@@ -1,27 +1,50 @@
 {
-  "run_at": "2026-12-02T04:36:18Z",
+  "run_at": "2026-12-02T08:03:50Z",
   "local_date": "2026-12-02",
   "summary": [
-    "今日新聞主線集中在 台股大盤、AI伺服器、半導體，整體語氣偏多。",
+    "今日新聞主線集中在 AI伺服器、台股大盤、半導體，整體語氣偏多。",
     "主動ETF資料覆蓋 9/10 檔，約 90%，可用來判斷經理人大方向。",
     "新聞若與ETF重倉、法人籌碼、S/A/B族群同向，可視為主線被盤面承認；仍不直接當買進訊號。"
   ],
   "topics": [
     {
-      "topic": "台股大盤",
-      "news_count": 21,
-      "tone_score": 2,
+      "topic": "AI伺服器",
+      "news_count": 22,
+      "tone_score": 1,
       "tone": "偏多",
       "market_hits": 0,
       "trust": "B",
       "trust_label": "B級｜新聞主線有盤面/ETF部分驗證",
       "examples": [
         {
-          "title": "三大法人買賣超– 外資買超(3661)世芯-KY、(2454)聯發科，投信買超(3711)日月光投控、(2383)台光電，法人合計買超257.31億元(1201)｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "title": "Nvidia攜手SpaceX打造太空AI超級電腦，預計2027年升空 - iThome",
           "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxOeTRVWkctOU1OME1odGtxbW9JV1FGUi1XanNMcmRONFhQX2ZGSnh5QmdmN1liRU1xd2lieWdWZGtnaFJ2LXhlRC1hYlJmSFlVbEVfM3VLZDFUbXBHZ2staV9wSVdRaE52YTQ5RzZVc3JvZ0pvekJ2NkJUVUVmMUkxQi0xT21RREV3MTRuXzRyV2hCNWhwMkNFM0J0anJyM2c3bGZWUURFLVZSY0I1bUM4amIya3ZOalJ2TEctR1A1WGlTaTRvMXJkRWZYYWJkbjVFNmprcmNibVdvZG1KbUU0dUVxczZaVEtjeW1uSlBkZHBXN21DcnJNTGstTVJTTXg1RnZJeVFqaE43bGpKWUttYktsU3hINUg3V01NTy1DOUhXSFhTOVdtcFI4c2dqckduYXZOOFh2azNCMEhSOXpOclZiT0hYRzBXYXVQaHB1VW0zeW5wNV9ndlJQQktoZGVDdEJ1Y0VWNzV4TF9Ta2tocmNHZUdiMW9WN3Ria3RxT1hWeGpydUMwTmMtYXN1TmdpWGZaRzdUVFdNdkZkR1hiZDBfNXhLMmdsUTJ6aGp2cTFzMWZmam9aQU1ZNUVVcWt6RXVqVU45ejZwUmNvZEl6c0FFTjY1WVAxZWdzcVhKYkVUWWozSG1rcWxDZGZNdnhhSGdGQ1RRS21DNDBFR3VmRHlabXg5Z1Z4RWNHUjB3VEhObmFDemRTV3hzOGp5bWp4Z01xNFM3VjJxTHBYTDF1QWhfbkQwWnlFcmZWODBXVVIwZzU5WmF5Ml9kMHVFcDM2dzQ5dGhTRDNZc2Z5U2JfaWhVVGRJenhVNEg4OE56Sm1ZbFBrLWdROGVqZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CWXM3eEdSNmk5c1FZQ0ZCS05OeHVxcTlsNnR4NWM3LTl2VDlQTU5VQVdyNWRWWmNJYU9paXI0UUw0Zk1IdGlKM2dCM19Ndw?oc=5",
           "tone": "中性"
         },
+        {
+          "title": "仁寶規劃推出 NVIDIA Vera RTX PRO 伺服器 - 經濟日報",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvTjk4VWphR2c5X05FVW4yNm1laUduN1JQb0s2WlNSZW40eWxyNktiV1JrVHFEblY5RjdObG9HOFcwaER3NGxZY05FWHlUMzN0RTRoM0VEaVJCUdIBX0FVX3lxTE5oaGVuWnk0ZUg4UVlnY2RBYzZsMng4QWc0VHNkUjJCX1ZFSm1KUkk5LWJvcmp0bHNjVWs5MjBxZWNNMW1PbUZuVWtzUEFpcVNBZHNZV3l2VXAwWFhMYlJR?oc=5",
+          "tone": "中性"
+        },
+        {
+          "title": "協易機（4533）跨入AI伺服器與低軌衛星題材 股價強勢上攻 - 理財周刊",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xX25QSlcwdHBrZ21HTHpJcGlGTVdScmgwNGR4V3c3VTRCWG5VNThTQ2p0Skh4SWMzeTBmaVhLQ1FBUnNzMU5WUzV0enRTSEx3QWtWdGs0SkJacnotX1RGTGlGVkRzMVVsdWpQRjRndw?oc=5",
+          "tone": "中性"
+        }
+      ]
+    },
+    {
+      "topic": "台股大盤",
+      "news_count": 20,
+      "tone_score": 2,
+      "tone": "偏多",
+      "market_hits": 0,
+      "trust": "B",
+      "trust_label": "B級｜新聞主線有盤面/ETF部分驗證",
+      "examples": [
         {
           "title": "遭MSCI踢出成分股！「這檔」遭外資、投信、自營商聯手賣超1.3萬張 投信殺出11.8億元最兇 - Yahoo股市",
           "source": "Google News",
@@ -29,57 +52,28 @@
           "tone": "偏空"
         },
         {
-          "title": "台股爆量小漲、投信加碼238億 三大法人同站多方買超257.31億元 - 鉅亨網",
+          "title": "三大法人買賣超– 外資買超(3661)世芯-KY、(2454)聯發科，投信買超(3711)日月光投控、(2383)台光電，法人合計買超257.31億元(1201)｜豐雲學堂2026 年 12 月 - 永豐金證券",
           "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmWjRoZGV1YUlFVkUyUkNTVURpbFNSNHh5NlhDUGwwZ013bDlJUTh2ZHFjaXNtcndXSURUTUp4SFpMcE5hQmZUX041QQ?oc=5",
-          "tone": "偏多"
-        }
-      ]
-    },
-    {
-      "topic": "AI伺服器",
-      "news_count": 21,
-      "tone_score": 2,
-      "tone": "偏多",
-      "market_hits": 0,
-      "trust": "B",
-      "trust_label": "B級｜新聞主線有盤面/ETF部分驗證",
-      "examples": [
-        {
-          "title": "目標價喊出1,755元！「散熱大廠」美系ASIC新客戶12月開始出貨明年迎多家新客戶、ASIC營收占比有望超越GPU - Yahoo股市",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQU0NRTVZobEIwaDVQYVoyS1ZPb01oMFY3WU1mUXpZNXpQUFZzTkZ5eXlnbHA5YU55Q0FKaDhET3NIX0dqM2RCWkI3UzRSQXZfQzZaalRPYXRJQnBqVUNDdERtc2hodjRjLTZfbWpPTDFiM0UzVFNRT0s3cUlXYjJDdlhzZ0F6REZHa0xWNTlEVTVOWXN0RUNKR1NqZXhNdWtTcF9SQzZXN0d4bXJnXzFOaFRTd3VTd1hCVDEtSzE3Y05qMWEzNUZUaXU4Y3VxdkllZkRadldWRkxndFA5QnluRTRuWXc3TnI5dW1KTEJFZDJaSG9xSjlpMVh1b3pfa0dvUXcxLXZyc3ZPUDNiSFZzeDBPbFYxR1BPYjg3YVZpbEJiOWUteHFGYzBWWTl2NkdvWkY5bjZaN0doOExyV3dNUDEtaGFjTHd2M1FqcG10RGRNUW5FWGc0RWdDUkRvLUh6OU1wLVVtNlg5SkJJU01QZ1hBdW9SYkdKUHRLYjY1djI2cEdmeDNtVnFpZjFBd0NSZzNubGNZLXl6SXNvR3lUekFiancyZHJDR2hydUhsWmxPVFNLMlhMNUJ6Z0c3Zw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxOeTRVWkctOU1OME1odGtxbW9JV1FGUi1XanNMcmRONFhQX2ZGSnh5QmdmN1liRU1xd2lieWdWZGtnaFJ2LXhlRC1hYlJmSFlVbEVfM3VLZDFUbXBHZ2staV9wSVdRaE52YTQ5RzZVc3JvZ0pvekJ2NkJUVUVmMUkxQi0xT21RREV3MTRuXzRyV2hCNWhwMkNFM0J0anJyM2c3bGZWUURFLVZSY0I1bUM4amIya3ZOalJ2TEctR1A1WGlTaTRvMXJkRWZYYWJkbjVFNmprcmNibVdvZG1KbUU0dUVxczZaVEtjeW1uSlBkZHBXN21DcnJNTGstTVJTTXg1RnZJeVFqaE43bGpKWUttYktsU3hINUg3V01NTy1DOUhXSFhTOVdtcFI4c2dqckduYXZOOFh2azNCMEhSOXpOclZiT0hYRzBXYXVQaHB1VW0zeW5wNV9ndlJQQktoZGVDdEJ1Y0VWNzV4TF9Ta2tocmNHZUdiMW9WN3Ria3RxT1hWeGpydUMwTmMtYXN1TmdpWGZaRzdUVFdNdkZkR1hiZDBfNXhLMmdsUTJ6aGp2cTFzMWZmam9aQU1ZNUVVcWt6RXVqVU45ejZwUmNvZEl6c0FFTjY1WVAxZWdzcVhKYkVUWWozSG1rcWxDZGZNdnhhSGdGQ1RRS21DNDBFR3VmRHlabXg5Z1Z4RWNHUjB3VEhObmFDemRTV3hzOGp5bWp4Z01xNFM3VjJxTHBYTDF1QWhfbkQwWnlFcmZWODBXVVIwZzU5WmF5Ml9kMHVFcDM2dzQ5dGhTRDNZc2Z5U2JfaWhVVGRJenhVNEg4OE56Sm1ZbFBrLWdROGVqZw?oc=5",
           "tone": "中性"
         },
         {
-          "title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭 - BBC",
+          "title": "三大法人》轉賣10.61億元！外資終止連2買，投信逆勢連5買、鎖定5檔個股 | 下班經濟學 | 財經 - 風傳媒",
           "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJaVVIYmxNcGVOSHZwcmo5ekpLeFhtblRING50VWYxdVBJTG9XbmFLWjBVc0x3RDFVWUEzM2lMNmV4MGdTOXA0alcwU1J2Rk5wUTI5dnBwaDktemw0NXN1QkgwaExNOU3SAWxBVV95cUxOUWtsQzhzZ2I1Q0dTcHp2SDRUOFVNZVp6MFpqNml5WXk1dHB5Mk4wS29FRlpyaFVNbVdhb1hoWXlhbDgzc1JmVnBFSThrN0lOWGhTOW1XN3pIaHdBQ1JjWVlyMDVXZXFwaUgxUHA?oc=5",
-          "tone": "中性"
-        },
-        {
-          "title": "高階AI伺服器明年出貨估倍增台積晶圓代工市占率逾7成背後數據分析師這麼說- 日報 - 工商時報",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yVktoV1pnQS02XzFJcmR5YVZZOGllMzk4OU1pTWt2UHQxRmhiQ253QUt3ZXBWNm1PWU9HQ0JmQnh6V1FQSXJmTkFWS0J6dkxkWFJxcGdkUTdpc1NJOF93?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tUk01cm9qaGNEcVNiVHNsRl83OWVqdWZuSFRob3ZERTVCcGZpZy1Wb2dialdHSTR1VG82TkF5Z0tMZXM4Nk54S3drakxkQQ?oc=5",
           "tone": "中性"
         }
       ]
     },
     {
       "topic": "半導體",
-      "news_count": 15,
+      "news_count": 14,
       "tone_score": 0,
       "tone": "中性",
       "market_hits": 3,
       "trust": "A",
       "trust_label": "A級｜新聞＋盤面＋ETF覆蓋同向",
       "examples": [
-        {
-          "title": "三大法人買賣超– 外資買超(2408)南亞科、(3008)大立光，投信買超(2330)台積電、(2383)台光電，法人合計賣超1140.07億元(1106)｜豐雲學堂2026 年 11 月 - 永豐金證券",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxPMDhRVVBBMWNxSzJPRy1uNUhob2Iyb2RZMHlXbGRpWUFJaFR5VnExSTFCZUhsSmc0NlZhR3RBQmNsbEJjQ213dXdaUVhLa1JPTE13cjhqempDYjNCSzBWeFhHT3BzNmg0SVhZTFpfSFN0QVRfamdhdEUxNjA0ejUtRXB6bUZtVEpOQ0dnMzZzRUhrN0VlZk5rcXRCZ3FfUzJZcndja0I0TWs5bVJYZ1ZjZ1kyUGUxQ3h2U1hLWFpRcVVzUTlSRHIzVFhHd1dWbHUtWi1YWWVGTGFycE9mcS13Y0x2LXVseDM4cUhUWThkR3ZnNnhGOU90QkxkY0otZ0F4VThmaFFIdTRxWFcxT0Q0Znh0bFdoUkRmWXFweEh0Mk5uX2FJWHNXWlpycGxIYzJ0N3RGWmt4VUhkdlk5RVMwQTZqUV9SR0hKdzZrdnNKa1JFNEUxeFFZeEJTMDlZeFdrRW9vU1pIbmR3LTliRHcyaGxSTm5OaDYxQ0hyRHRKNS1mWU1NaXl2R1VNX0h6dEJKTEhVTGVoc0x2eU5zNHJORnNJSW1tS01Rcm1hbVlNXzlNTWl2WUtjVGRCa0w4bEsyUTE4aUJtcXJLYWRCdHBVN2hDSTJVcEhkUnE1ZVV6QWFsSTNjUXQyQ3dSOTZrQ3FrbjJyNkNTOW1iMGRqejlGS3B2dEUtcl9ZN0lGeUdFT2VYRWtOTmRwUkItNWhERWVhQk5QMXBJcWZ3RE81Um9Fbm9ZTEpybXNUSFJzdV9UTzNMQW9hemxITVpHZkFBZGhaN2FkUEVOTnVuMWFYS1pXVTNBUW9qSDlhX2pfbg?oc=5",
-          "tone": "中性"
-        },
         {
           "title": "三大法人買賣超 – 外資買超(6274)台燿、(8046)南電，投信買超(2330)台積電、(3711)日月光投控，法人合計賣超632.07億元 - 永豐金證券",
           "source": "Google News",
@@ -91,24 +85,24 @@
           "source": "Google News",
           "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQU0NRTVZobEIwaDVQYVoyS1ZPb01oMFY3WU1mUXpZNXpQUFZzTkZ5eXlnbHA5YU55Q0FKaDhET3NIX0dqM2RCWkI3UzRSQXZfQzZaalRPYXRJQnBqVUNDdERtc2hodjRjLTZfbWpPTDFiM0UzVFNRT0s3cUlXYjJDdlhzZ0F6REZHa0xWNTlEVTVOWXN0RUNKR1NqZXhNdWtTcF9SQzZXN0d4bXJnXzFOaFRTd3VTd1hCVDEtSzE3Y05qMWEzNUZUaXU4Y3VxdkllZkRadldWRkxndFA5QnluRTRuWXc3TnI5dW1KTEJFZDJaSG9xSjlpMVh1b3pfa0dvUXcxLXZyc3ZPUDNiSFZzeDBPbFYxR1BPYjg3YVZpbEJiOWUteHFGYzBWWTl2NkdvWkY5bjZaN0doOExyV3dNUDEtaGFjTHd2M1FqcG10RGRNUW5FWGc0RWdDUkRvLUh6OU1wLVVtNlg5SkJJU01QZ1hBdW9SYkdKUHRLYjY1djI2cEdmeDNtVnFpZjFBd0NSZzNubGNZLXl6SXNvR3lUekFiancyZHJDR2hydUhsWmxPVFNLMlhMNUJ6Z0c3Zw?oc=5",
           "tone": "中性"
+        },
+        {
+          "title": "高階AI伺服器明年出貨估倍增台積晶圓代工市占率逾7成背後數據分析師這麼說- 日報 - 工商時報",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yVktoV1pnQS02XzFJcmR5YVZZOGllMzk4OU1pTWt2UHQxRmhiQ253QUt3ZXBWNm1PWU9HQ0JmQnh6V1FQSXJmTkFWS0J6dkxkWFJxcGdkUTdpc1NJOF93?oc=5",
+          "tone": "中性"
         }
       ]
     },
     {
       "topic": "利率/總經",
-      "news_count": 13,
+      "news_count": 12,
       "tone_score": 0,
       "tone": "中性",
       "market_hits": 0,
       "trust": "B",
       "trust_label": "B級｜新聞主線有盤面/ETF部分驗證",
       "examples": [
-        {
-          "title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭 - BBC",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJaVVIYmxNcGVOSHZwcmo5ekpLeFhtblRING50VWYxdVBJTG9XbmFLWjBVc0x3RDFVWUEzM2lMNmV4MGdTOXA0alcwU1J2Rk5wUTI5dnBwaDktemw0NXN1QkgwaExNOU3SAWxBVV95cUxOUWtsQzhzZ2I1Q0dTcHp2SDRUOFVNZVp6MFpqNml5WXk1dHB5Mk4wS29FRlpyaFVNbVdhb1hoWXlhbDgzc1JmVnBFSThrN0lOWGhTOW1XN3pIaHdBQ1JjWVlyMDVXZXFwaUgxUHA?oc=5",
-          "tone": "中性"
-        },
         {
           "title": "台積電德州廠細節曝光！擬砸226 億美元建2 奈米廠，10年減稅成設廠關鍵｜股市話題｜豐雲學堂2026 年 11 月 - 永豐金證券",
           "source": "Google News",
@@ -120,13 +114,19 @@
           "source": "Google News",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IV1NFV2RlS0p0ZVM3czJsZnRleXlWMzJ1dTlyZjAtZmt3OThhQTUtZ3dPZTc0RkoxQ3ZQM056SkxDalNBczlBRzlvOExiWWE20gFWQVVfeXFMTUF1Q08tMFdGWUUwRUdoRmZLY2tzaExhbURVcGhPSXAtazQ0MUdPU0JxSmF5YjVic3JWV3pvQklPNzNjMkIwUnNlUDVRNzg4eEVWNDR1a1E?oc=5",
           "tone": "中性"
+        },
+        {
+          "title": "Fed明年恐再升息！多家機構押注1月動手 花旗逆勢估降3碼 - Yahoo股市",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPYklWa0dnWUEwQ1ZPMjFSUDhzaEV6NWtFNHZMcFU3Y0U3OV9wQ0gtWjg1RHhrUjhzQWQ1YzFwd3hBRExETlRsV2tzTFY1THhoZVlobjZzS3Y3Q0hqTjFOMnd2VWNGSFRiMF9KZnlXRVhxdUNodjBUS2Eya196LVNLNFNaYTVGdDQ3aVZ4SjNsXzZPcnUyd1hXM2hCcTctRFlnandLVjNKalZzdHU3UGFKVlRmSUxsalZFRFRXZWlGSUpTR1h6QU91UV95WGp3YktmbUVOSnpYYU84UXNqOUl6UDN3VVNnTmlTRmdTbHIxeWVCVVVtRGpOQUgwRTAzemNOSWdJRmtzeFRSY29JdnFhcFVUdVRHcTJ3eENwMHFlVEZCa29mR09aaXFPV0hhOW0yOEtXVndSQk4zUV9tbE9FSDYteUR1alZSWk1GWWdva3J5aFpucGYteVE0U05XcV82U0l5LTFSYXAtdkQ2?oc=5",
+          "tone": "中性"
         }
       ]
     },
     {
       "topic": "PCB/ABF",
-      "news_count": 12,
-      "tone_score": 3,
+      "news_count": 11,
+      "tone_score": 2,
       "tone": "偏多",
       "market_hits": 0,
       "trust": "B",
@@ -145,38 +145,9 @@
           "tone": "中性"
         },
         {
-          "title": "【即時新聞】欣興(3037)爆量衝高翻黑，這「3檔載板概念股」同步面臨調節賣壓！ - CMoney投資網誌",
+          "title": "AWS Trainium4 概念股有哪些？4 家台廠的 PCB、載板與材料分工 - 口袋證券",
           "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQUZScXFiRGE2VUxkMUNzR2JPbF9qUzNMVThxcnE1bDJicGgyUHF1aVk0Z1h6eS1DQlh5MVZWN0FJTmUzSEZWT3FvY0ZkQkhPUUdpREE1dFVmUVBmSEd0YlNuaHRNZkZZdlktSnlNSEI4MV9pRV9Hc0J6akpPeGRoRG42eHNraDdockpheG9oVFc?oc=5",
-          "tone": "中性"
-        }
-      ]
-    },
-    {
-      "topic": "記憶體",
-      "news_count": 12,
-      "tone_score": 1,
-      "tone": "偏多",
-      "market_hits": 0,
-      "trust": "B",
-      "trust_label": "B級｜新聞主線有盤面/ETF部分驗證",
-      "examples": [
-        {
-          "title": "三大法人買賣超– 外資買超(2408)南亞科、(3008)大立光，投信買超(2330)台積電、(2383)台光電，法人合計賣超1140.07億元(1106)｜豐雲學堂2026 年 11 月 - 永豐金證券",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxPMDhRVVBBMWNxSzJPRy1uNUhob2Iyb2RZMHlXbGRpWUFJaFR5VnExSTFCZUhsSmc0NlZhR3RBQmNsbEJjQ213dXdaUVhLa1JPTE13cjhqempDYjNCSzBWeFhHT3BzNmg0SVhZTFpfSFN0QVRfamdhdEUxNjA0ejUtRXB6bUZtVEpOQ0dnMzZzRUhrN0VlZk5rcXRCZ3FfUzJZcndja0I0TWs5bVJYZ1ZjZ1kyUGUxQ3h2U1hLWFpRcVVzUTlSRHIzVFhHd1dWbHUtWi1YWWVGTGFycE9mcS13Y0x2LXVseDM4cUhUWThkR3ZnNnhGOU90QkxkY0otZ0F4VThmaFFIdTRxWFcxT0Q0Znh0bFdoUkRmWXFweEh0Mk5uX2FJWHNXWlpycGxIYzJ0N3RGWmt4VUhkdlk5RVMwQTZqUV9SR0hKdzZrdnNKa1JFNEUxeFFZeEJTMDlZeFdrRW9vU1pIbmR3LTliRHcyaGxSTm5OaDYxQ0hyRHRKNS1mWU1NaXl2R1VNX0h6dEJKTEhVTGVoc0x2eU5zNHJORnNJSW1tS01Rcm1hbVlNXzlNTWl2WUtjVGRCa0w4bEsyUTE4aUJtcXJLYWRCdHBVN2hDSTJVcEhkUnE1ZVV6QWFsSTNjUXQyQ3dSOTZrQ3FrbjJyNkNTOW1iMGRqejlGS3B2dEUtcl9ZN0lGeUdFT2VYRWtOTmRwUkItNWhERWVhQk5QMXBJcWZ3RE81Um9Fbm9ZTEpybXNUSFJzdV9UTzNMQW9hemxITVpHZkFBZGhaN2FkUEVOTnVuMWFYS1pXVTNBUW9qSDlhX2pfbg?oc=5",
-          "tone": "中性"
-        },
-        {
-          "title": "台積電下一戰是「記憶體牆」！光靠先進製程已不夠，專家解析AI如何改寫晶圓代工模式 - 數位時代",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HRW50OUYtTlJ6bGdTZzVSTEc2TjBnaTBXaUNYNUhGSk5WejFkMldwa3Yzd3Bld3lVOWZhSW10dEkxdE94ekVhcS10aUx6eXF1MjJOVS1NTzVqWGNDVFNaNGdGWXA1dw?oc=5",
-          "tone": "中性"
-        },
-        {
-          "title": "DRAM與NAND景氣分歧，2027年記憶體行情恐轉向，南亞科、群聯誰將受到衝擊？｜股市話題｜豐雲學堂2026 年 11 月 - 永豐金證券",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNQU9BVUpFWUV0YWI2Y2dRaHAwUmhtQVdlaENxQk1EYzUxUHRYQVBNWmFPbm1tLUY5d2pzYnVOUk52ODZEbTFscUhkeWhnU19iVnFUanhMQUpXMDJXcnJGX0l4NmJzZTFyV2NybVFNYW9VNmk2ZHFXVUhuSVJjOXk5Y2xWSF9ZcmRBOURVSW5YU3ZreUtFVzBKUzR4THp0UTl6QWV4UnYzMjRuSC14bnhzamJkMnZUSmQ4cE11ZnV5TWlURkQ4dEgtSV9kaWxQbVdGbDE3Rk5sQVU2Y1B4RW1zMVh5a3ZMcldET0FJRFFJejJZWXdKaEZOYXk2MS1UMVlIV3JFdmkxU2I0OExCRjJCekdONGRRT2lXTnliTmNRaUJaZEtfS3JSYTlTSFQycmdKbHJjM3hpZ3ZyNXJoSE4yWXlfQU1NQ3BTSmlrU2hoU3pOV0RSTFE4X0tFUkh0ZmU1R2VRY3MzSjBDdmtfSVlHWUhVRkU1UWFFeEFzOGs5Y2JleWpYVkZrRzQtM2RRbWN6WUhvOXZ3WEl5a2RHaHljU1pRYnV3SC03cVc4UmNINXdFYUt6OGM0U3JZa0pyZlMwdmYweEhQX1V5alZJRUxKbFFqTC1SVmxzaHE0cFRSWmROdm1tZmw3Y2NoaDBLTTA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oeDdaY2lmV3FzYUp6VlFCS2lpd3hUZndCeUN6ak9Xa0QwMHM5enVEYkd2SVN6RDVUUWY2SlRla05rV2RmWUdsUV9aQ2w2T0ItanBIQXd1eFBKNmVZdDNvVk9NV21vQQ?oc=5",
           "tone": "中性"
         }
       ]
@@ -184,8 +155,8 @@
     {
       "topic": "高息/主動ETF",
       "news_count": 11,
-      "tone_score": 0,
-      "tone": "中性",
+      "tone_score": 1,
+      "tone": "偏多",
       "market_hits": 0,
       "trust": "B",
       "trust_label": "B級｜新聞主線有盤面/ETF部分驗證",
@@ -203,9 +174,38 @@
           "tone": "中性"
         },
         {
-          "title": "主動式台股ETF 全贏大盤- 日報 - 工商時報",
+          "title": "台股主動式ETF持股重疊逾6成空頭互踩恐成殺盤放大器| 財經掃描 - 聯合報數位版",
           "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SY2ZVaXFpb3R4TjVnMjJmMk5mR0N1MjRZbkM3OVJNZUhRcjBwVExWelJxU1NfQm5qSzI1S0p4LUVlQjI4U1lMYlZfN3F2V3R5UGlKaE1uUlZfQU45MEd3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CanNlRkZjUmhER0hYcGRZY0NYTDc4MnVuZXNLX1l1dC1HV3BxbEk0M1BXWVFBVmlGSzQ4TW40WGwzYmNjb3RzT2ZrMTdyZXY4QUp0cWQ0cw?oc=5",
+          "tone": "中性"
+        }
+      ]
+    },
+    {
+      "topic": "記憶體",
+      "news_count": 11,
+      "tone_score": 0,
+      "tone": "中性",
+      "market_hits": 0,
+      "trust": "B",
+      "trust_label": "B級｜新聞主線有盤面/ETF部分驗證",
+      "examples": [
+        {
+          "title": "台積電下一戰是「記憶體牆」！光靠先進製程已不夠，專家解析AI如何改寫晶圓代工模式 - 數位時代",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HRW50OUYtTlJ6bGdTZzVSTEc2TjBnaTBXaUNYNUhGSk5WejFkMldwa3Yzd3Bld3lVOWZhSW10dEkxdE94ekVhcS10aUx6eXF1MjJOVS1NTzVqWGNDVFNaNGdGWXA1dw?oc=5",
+          "tone": "中性"
+        },
+        {
+          "title": "高盛示警NAND明年底恐跌20%至25%！DRAM漲勢也將放緩 中美雲端需求出現分歧 - 鉅亨網",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwNHRsaDFTWkU2WUZ2MkUwNmNralY3ZEhyazBlTlV2MUpUVU5FR1ZWVmVNcFlFVzgweGZRbG9fUXdHQzdCX3R4MnZMWTh4SGc?oc=5",
+          "tone": "中性"
+        },
+        {
+          "title": "DRAM與NAND景氣分歧，2027年記憶體行情恐轉向，南亞科、群聯誰將受到衝擊？｜股市話題｜豐雲學堂2026 年 11 月 - 永豐金證券",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNQU9BVUpFWUV0YWI2Y2dRaHAwUmhtQVdlaENxQk1EYzUxUHRYQVBNWmFPbm1tLUY5d2pzYnVOUk52ODZEbTFscUhkeWhnU19iVnFUanhMQUpXMDJXcnJGX0l4NmJzZTFyV2NybVFNYW9VNmk2ZHFXVUhuSVJjOXk5Y2xWSF9ZcmRBOURVSW5YU3ZreUtFVzBKUzR4THp0UTl6QWV4UnYzMjRuSC14bnhzamJkMnZUSmQ4cE11ZnV5TWlURkQ4dEgtSV9kaWxQbVdGbDE3Rk5sQVU2Y1B4RW1zMVh5a3ZMcldET0FJRFFJejJZWXdKaEZOYXk2MS1UMVlIV3JFdmkxU2I0OExCRjJCekdONGRRT2lXTnliTmNRaUJaZEtfS3JSYTlTSFQycmdKbHJjM3hpZ3ZyNXJoSE4yWXlfQU1NQ3BTSmlrU2hoU3pOV0RSTFE4X0tFUkh0ZmU1R2VRY3MzSjBDdmtfSVlHWUhVRkU1UWFFeEFzOGs5Y2JleWpYVkZrRzQtM2RRbWN6WUhvOXZ3WEl5a2RHaHljU1pRYnV3SC03cVc4UmNINXdFYUt6OGM0U3JZa0pyZlMwdmYweEhQX1V5alZJRUxKbFFqTC1SVmxzaHE0cFRSWmROdm1tZmw3Y2NoaDBLTTA?oc=5",
           "tone": "中性"
         }
       ]
@@ -213,16 +213,16 @@
     {
       "topic": "美股科技",
       "news_count": 8,
-      "tone_score": 1,
-      "tone": "偏多",
+      "tone_score": 0,
+      "tone": "中性",
       "market_hits": 0,
       "trust": "B",
       "trust_label": "B級｜新聞主線有盤面/ETF部分驗證",
       "examples": [
         {
-          "title": "費半連四彈逼近萬點，留意MRVL盤後下跌的振盪；台股站穩月線，黃仁勳變數漸除，逢震盪布局｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "title": "紐交所與納斯達克爭奪代幣化股票市場！67家上市公司拒絕入場 - 群益期貨",
           "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPYVNsdXB6dUt5TlFUUGNyYUd4eFJ5aG5oMjNtM0d3Vk5oUWR5cGhNMGxIUnVmbTNET1kzcE9oTG1handvRGdnSi1kcjdlYkJEbmNQZUlOaS1DS01hRkpkam8yeC1lTXBYMGd3TkFFVGdVZ0l3OElLcGwyTU5FeWNDMEVLdUo0dE9XNTdXQ2lYbTBiVk1vd1NDS3dha2hGSmlZUGJwSWprbXBEQ2k2Z2d5SEtIbzFqaUtfRE5UcHFfdF9xV1NHdC1KTFREb1BodXp4REhQb1NJd0RJc3VyY0VxRjFfNERIWGJWUW1kZE5rMGs2Ni1wUjhLdjJKUmZnZmlHNm84dGhOX3BtOFNjeGlvSFNEZ0V6c09vMDNvbk1vZ0VvWHNxb2FoNmN6aHZ5cmhMVDlDVWxDZElqMXp2TnhrQVp1R0ItMkI0Mkt5bjhPdTM5UXJhM194TlFDaF9SVXM3cFk4VG8wVnJzM29YQk01cWVvR2V1Ym10Qng3czRWakN4eDRxdjVhOHo1UE5GTnlNTDdYNXRpSUYtbUNtaVNUVTQyRndBT2pZMFQyNmlndXV1S2JfVmhWelZNeXNxcHU4bTNPdjNQcWQySExBdzRGRG41Y1N6UXVrQXZZaVFudS1SZS1aUDNZWUxKeU1SSzBYT2RlRnNKYTRmaHVXSVMyM3lKSTh2TTFWWTZjWHJvTUR5TnpYLTJPMFRaSmd5NkpxcS1EWXlJMXZRZ3ZCbDVQQXcyeUhjbVh6WXVISWozMy1ScllnY0E?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcEhZNEQxZ0FUeGl2WVlpYVhxMk5sRG56Rm9uTWZDLXRiWVpXMlRacUFEcG13RUE2WjdzcTBELWpwXzNKbEVKX3RQNHpTQTF5NmVwRmRHcXBnWGVSNVdLTmcxRGVEVGQwRDFqZjRPemtaWnl0VXJVaVBwR3NFRno4SG02N1lVbjZwUEtsMUtvWQ?oc=5",
           "tone": "中性"
         },
         {
@@ -241,7 +241,7 @@
     },
     {
       "topic": "金融",
-      "news_count": 3,
+      "news_count": 4,
       "tone_score": 0,
       "tone": "中性",
       "market_hits": 1,
@@ -249,21 +249,21 @@
       "trust_label": "C級｜只有新聞熱度，先看不追",
       "examples": [
         {
-          "title": "AI股大怒神嚇夠了？布局金融股ETF 00998A 今年含息報酬逆勢繳出逾5% 人氣高息主動式ETF仍虧逾2成 - 觀傳媒",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKRG1YRlJKRW1hS0MzSkZmYnNZU0t5WUgzZy1wcW5oYXFSaWZoU24yQkl4MV9CT0dYUWNYdW1LTUlyNHlBNWF1cHBQUFFWOWZWdDZzT3ZrYw?oc=5",
-          "tone": "中性"
-        },
-        {
           "title": "00981A 主動統一台股增長ETF ，配息、成分股、50 檔動能核心持股一次看 - 口袋證券",
           "source": "Google News",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9veU15alZhdHRlRFJSTmRWRjJMUzF2Sm1BT2V2UC1RWjFOVlIxZVZ0RUZVTmRXeDQ5Y3IxRVowaVhlTVFsS0lrUTgxbXRxX1MzMzZENVdR?oc=5",
           "tone": "中性"
         },
         {
-          "title": "美元走強、美債殖利率破5% 國銀看金價短線承壓 - UDN",
+          "title": "10年期美債殖利率重返5% 美股照樣走揚 - 鉅亨網",
           "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CSUtFZVJiS1N6Yll3TVhBUUZlTzJYZldBTEFDbjdoYnhLVEpKNzlkb2tYdnhjVElaUUt1OEszd2toNkprbkJ5UmFUakYwWGVN0gFWQVVfeXFMTUJPUUhfRUx3VHJzWDJOdXM5cHlMbXhPcXV0a2IzMFQ4eWRQRm1tV3lQdjc1Q1lkcGNxQWhUVEFibkJkMkpsMkFteElOdzBuUUd6UHFYMHc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFTm5IN2xwX3dsZlplZmVhZ3NRQlF5WUNocFN4NUxsY3pYS2dtdDB4Ylo3Wm5sM09QbmJZVGZBQ3p4ejVBYl9SWDJKR0hMdlk?oc=5",
+          "tone": "中性"
+        },
+        {
+          "title": "Fed 本月升息機率高 富達：高殖利率環境延續 固定收益投資價值浮現 - 經濟日報",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00U0U1YUd6bndJb1BXcXdqUHhRM0prM3o4VzVuVE1vaVBlSjhJUjRPbDhvMFpoczNkTjJ3cGc4cUt6enlva0Y0dEVPVkNKOENBR1BvX3BCRWJUZ9IBX0FVX3lxTE92aVI1d3Y2MzU2bEF5dHZsWXlaLUpqQlNGS1N0eHFvTGFvQWhsdGVCWjRuRW4tRGt1T0hISXhFWDV2dW5CcE5qRUk3Ql9NVDRQNmVxc0lfWno5YTJTVnBv?oc=5",
           "tone": "中性"
         }
       ]
@@ -293,21 +293,6 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "台股 OR 加權指數 OR 外資 投信",
-      "title": "三大法人買賣超– 外資買超(3661)世芯-KY、(2454)聯發科，投信買超(3711)日月光投控、(2383)台光電，法人合計買超257.31億元(1201)｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxOeTRVWkctOU1OME1odGtxbW9JV1FGUi1XanNMcmRONFhQX2ZGSnh5QmdmN1liRU1xd2lieWdWZGtnaFJ2LXhlRC1hYlJmSFlVbEVfM3VLZDFUbXBHZ2staV9wSVdRaE52YTQ5RzZVc3JvZ0pvekJ2NkJUVUVmMUkxQi0xT21RREV3MTRuXzRyV2hCNWhwMkNFM0J0anJyM2c3bGZWUURFLVZSY0I1bUM4amIya3ZOalJ2TEctR1A1WGlTaTRvMXJkRWZYYWJkbjVFNmprcmNibVdvZG1KbUU0dUVxczZaVEtjeW1uSlBkZHBXN21DcnJNTGstTVJTTXg1RnZJeVFqaE43bGpKWUttYktsU3hINUg3V01NTy1DOUhXSFhTOVdtcFI4c2dqckduYXZOOFh2azNCMEhSOXpOclZiT0hYRzBXYXVQaHB1VW0zeW5wNV9ndlJQQktoZGVDdEJ1Y0VWNzV4TF9Ta2tocmNHZUdiMW9WN3Ria3RxT1hWeGpydUMwTmMtYXN1TmdpWGZaRzdUVFdNdkZkR1hiZDBfNXhLMmdsUTJ6aGp2cTFzMWZmam9aQU1ZNUVVcWt6RXVqVU45ejZwUmNvZEl6c0FFTjY1WVAxZWdzcVhKYkVUWWozSG1rcWxDZGZNdnhhSGdGQ1RRS21DNDBFR3VmRHlabXg5Z1Z4RWNHUjB3VEhObmFDemRTV3hzOGp5bWp4Z01xNFM3VjJxTHBYTDF1QWhfbkQwWnlFcmZWODBXVVIwZzU5WmF5Ml9kMHVFcDM2dzQ5dGhTRDNZc2Z5U2JfaWhVVGRJenhVNEg4OE56Sm1ZbFBrLWdROGVqZw?oc=5",
-      "source": "Google News",
-      "published": "Tue, 01 Dec 2026 08:55:17 GMT",
-      "snippet": "三大法人買賣超– 外資買超(3661)世芯-KY、(2454)聯發科，投信買超(3711)日月光投控、(2383)台光電，法人合計買超257.31億元(1201)｜豐雲學堂2026 年 12 月 永豐金證券",
-      "seed_topic": "台股大盤",
-      "topics": [
-        "台股大盤"
-      ],
-      "tone_score": 0,
-      "tone": "中性"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "台股 OR 加權指數 OR 外資 投信",
       "title": "遭MSCI踢出成分股！「這檔」遭外資、投信、自營商聯手賣超1.3萬張 投信殺出11.8億元最兇 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPa2psSXlKTFVBWnJtbzUwU3Z0Z2xveWlYTUNKMC1NMVlzOHpURkFqLUN2aXpaV1NIUGNqYnQ4aGRFNXVpb2JOSDNvT0dqbE9NZjgtTXJLWjFsQ3NmNXcyNGNLekp5am5lX1Yyb2tneUZTdEdnaGxWREI3dk15VndvV2JISWltbHYzay1paDZLUkpuVTFtb2R5ekdNTzhWMmVMMDJ4QnYteklSQ2hYVlBGbWlOWHc3MGt0V1dWX1VmbFpPLWpBbEY1OEcxckNpb21VNUJwSEJCYU01NWRab3UydGw5elpwdVBfYlRhNEY3LXF0QmJYcU9adFRLZ05DeFY1LWdqUUVBQ3BRTTNuZDVoaUZzU1JDR1pFcUE1X0FNOGk4aVpuQ0FMeDR5NlZyZmtxU2VfZ2JTN3pvV2ROMFNtc0JhSGwwYWZCWXM2cldUYXY4bXJXa2dN?oc=5",
       "source": "Google News",
@@ -323,6 +308,36 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "台股 OR 加權指數 OR 外資 投信",
+      "title": "三大法人買賣超– 外資買超(3661)世芯-KY、(2454)聯發科，投信買超(3711)日月光投控、(2383)台光電，法人合計買超257.31億元(1201)｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxOeTRVWkctOU1OME1odGtxbW9JV1FGUi1XanNMcmRONFhQX2ZGSnh5QmdmN1liRU1xd2lieWdWZGtnaFJ2LXhlRC1hYlJmSFlVbEVfM3VLZDFUbXBHZ2staV9wSVdRaE52YTQ5RzZVc3JvZ0pvekJ2NkJUVUVmMUkxQi0xT21RREV3MTRuXzRyV2hCNWhwMkNFM0J0anJyM2c3bGZWUURFLVZSY0I1bUM4amIya3ZOalJ2TEctR1A1WGlTaTRvMXJkRWZYYWJkbjVFNmprcmNibVdvZG1KbUU0dUVxczZaVEtjeW1uSlBkZHBXN21DcnJNTGstTVJTTXg1RnZJeVFqaE43bGpKWUttYktsU3hINUg3V01NTy1DOUhXSFhTOVdtcFI4c2dqckduYXZOOFh2azNCMEhSOXpOclZiT0hYRzBXYXVQaHB1VW0zeW5wNV9ndlJQQktoZGVDdEJ1Y0VWNzV4TF9Ta2tocmNHZUdiMW9WN3Ria3RxT1hWeGpydUMwTmMtYXN1TmdpWGZaRzdUVFdNdkZkR1hiZDBfNXhLMmdsUTJ6aGp2cTFzMWZmam9aQU1ZNUVVcWt6RXVqVU45ejZwUmNvZEl6c0FFTjY1WVAxZWdzcVhKYkVUWWozSG1rcWxDZGZNdnhhSGdGQ1RRS21DNDBFR3VmRHlabXg5Z1Z4RWNHUjB3VEhObmFDemRTV3hzOGp5bWp4Z01xNFM3VjJxTHBYTDF1QWhfbkQwWnlFcmZWODBXVVIwZzU5WmF5Ml9kMHVFcDM2dzQ5dGhTRDNZc2Z5U2JfaWhVVGRJenhVNEg4OE56Sm1ZbFBrLWdROGVqZw?oc=5",
+      "source": "Google News",
+      "published": "Tue, 01 Dec 2026 08:55:17 GMT",
+      "snippet": "三大法人買賣超– 外資買超(3661)世芯-KY、(2454)聯發科，投信買超(3711)日月光投控、(2383)台光電，法人合計買超257.31億元(1201)｜豐雲學堂2026 年 12 月 永豐金證券",
+      "seed_topic": "台股大盤",
+      "topics": [
+        "台股大盤"
+      ],
+      "tone_score": 0,
+      "tone": "中性"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "台股 OR 加權指數 OR 外資 投信",
+      "title": "三大法人》轉賣10.61億元！外資終止連2買，投信逆勢連5買、鎖定5檔個股 | 下班經濟學 | 財經 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tUk01cm9qaGNEcVNiVHNsRl83OWVqdWZuSFRob3ZERTVCcGZpZy1Wb2dialdHSTR1VG82TkF5Z0tMZXM4Nk54S3drakxkQQ?oc=5",
+      "source": "Google News",
+      "published": "Wed, 02 Dec 2026 07:11:00 GMT",
+      "snippet": "三大法人》轉賣10.61億元！外資終止連2買，投信逆勢連5買、鎖定5檔個股 | 下班經濟學 | 財經 風傳媒",
+      "seed_topic": "台股大盤",
+      "topics": [
+        "台股大盤"
+      ],
+      "tone_score": 0,
+      "tone": "中性"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "台股 OR 加權指數 OR 外資 投信",
       "title": "台股爆量小漲、投信加碼238億 三大法人同站多方買超257.31億元 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmWjRoZGV1YUlFVkUyUkNTVURpbFNSNHh5NlhDUGwwZ013bDlJUTh2ZHFjaXNtcndXSURUTUp4SFpMcE5hQmZUX041QQ?oc=5",
       "source": "Google News",
@@ -333,6 +348,21 @@
         "台股大盤"
       ],
       "tone_score": 2,
+      "tone": "偏多"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "台股 OR 加權指數 OR 外資 投信",
+      "title": "2303 聯電 - 外資＆投信買超TOP 10 - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02TTQ3a2FNWXNWRmJkOFBnaGo2NXYtN21rRXNMd0lFeXV3allQOS1FbE1MeURIY1cwNDVjRkNJRFZ3WUZuS21aRlVPSFBHVGpVZ0ozd3JKMlI?oc=5",
+      "source": "Google News",
+      "published": "Tue, 01 Dec 2026 22:22:20 GMT",
+      "snippet": "2303 聯電 - 外資＆投信買超TOP 10 - 股市爆料同學會 CMoney",
+      "seed_topic": "台股大盤",
+      "topics": [
+        "台股大盤"
+      ],
+      "tone_score": 1,
       "tone": "偏多"
     },
     {
@@ -353,60 +383,30 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "台股 OR 加權指數 OR 外資 投信",
-      "title": "2303 聯電 - 外資＆投信買超TOP 10 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02TTQ3a2FNWXNWRmJkOFBnaGo2NXYtN21rRXNMd0lFeXV3allQOS1FbE1MeURIY1cwNDVjRkNJRFZ3WUZuS21aRlVPSFBHVGpVZ0ozd3JKMlI?oc=5",
+      "title": "《外資及投信4-2》外資賣超2.6712億元 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRUhUWkN0R3lONnRvbFVTSmhERGFqRHp2Z3I5eXV5QXhJTWptN0dxYW1MUXlXRHluYVdrOUZSVU5wUWFMUWJISEppNjZONkZaX3VzY3FzUklLTVc1YWkxVnhSVFpHRldVZU15elA3WmlxN0t0VUZ5bmhmZk5SU29aeTJYSnNmckxn?oc=5",
       "source": "Google News",
-      "published": "Tue, 01 Dec 2026 22:22:20 GMT",
-      "snippet": "2303 聯電 - 外資＆投信買超TOP 10 - 股市爆料同學會 CMoney",
+      "published": "Wed, 02 Dec 2026 07:46:00 GMT",
+      "snippet": "《外資及投信4-2》外資賣超2.6712億元 富聯網",
       "seed_topic": "台股大盤",
       "topics": [
         "台股大盤"
       ],
-      "tone_score": 1,
-      "tone": "偏多"
+      "tone_score": -1,
+      "tone": "偏空"
     },
     {
       "source_engine": "GoogleNewsRSS",
       "query": "台股 OR 加權指數 OR 外資 投信",
-      "title": "台股放量續漲，投信單日狂買 238 億！年底作帳行情提前開跑？ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zTmtUTzFqcFpTcXc5bHA2ZW5aazRWNlpjMXhDTWZodkY4YWlWUld2c2REdVNwZU9PeVN4ZHhRdkpxNEl3TkN1Z2xPQmhUUzMzb3ZBcUxEWGJlNkQwTkxuaTdXTkFYV3lKclJiRmlxR2VxZlpab1NhQmJLQlFjdw?oc=5",
+      "title": "三大法人買賣超 – 外資買超(6274)台燿、(8046)南電，投信買超(2330)台積電、(3711)日月光投控，法人合計賣超632.07億元 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxQUUtfZlBqODZrZ3JfSGt2eWZ6a1p5RGcxcjJBLWlFVDlZV3RNVnNYX19BTGhMTno5NXltZmtQSjRlYmwzY2ZiWnJISW1LV0RrcmFiam5iU3ZXLTNQUUF3UGFwcFc5aFVJcU4xakdPbC05dm56bEJhM0JUVTcwOXNSVHpaS1FfU0hyQ0pHS0RXMklDNi1CbnJrYjFXbkdaNHF6ZkJfdHRIdW9pZzgtVkg3bHpVMmpSbEJKZ2d2SjYyd3NNVk9veFNpWXRHb2FSSlRPdV9MMjNTOS0xOVEzdTkwZ3VTcHo4WVhCZTZPLXI2SnVBcGU1SzRNNEhRU2lxV2RaLVhkS3pURDlZcERuaUZzbVRJT1NRc29kQmNSQWJXNEZKSHpqd2VRZUo1cFFNaUVaZHdNRWs4Yjlqd0NyTTVLeWg5Z2lRd1FFRHFlTnE3dkVnaHlfaWh2Y2tkeUtpSGJuSlFtVVFUMHBXTGg2cm1vamRwR05HY3djRUJrMUZfMWoyUVR1LXQ4cWE3c2JFQ3VfemJRSUNhRGlQcl9PZkFtSXFNaGM5eHJjOVg1SkFPekE3ODZMX3B2b0ZKUGljX2tsYlM5SmNTVDJ3YjBhS1BTYTlWQXV4SGNaeFZ6bnc2dTVwM0xXSXRULU1ibmgzM0V3YjdzbnRobFVYTUcwVWR6ZTRYQmQwdE5PeEV4bEF6TlpleUt2dkdpRkFYRWJPa2RtQ0w4cl83WlFSTzVieFQ1Nk1nZks5akZjQlhIb2FhV3hwUjBCQTBrQTBXWXI2c1FUNUUtN3p4OUN5Q2FZMm5QUGVFZ3dMMHFiZXpF?oc=5",
       "source": "Google News",
-      "published": "Tue, 01 Dec 2026 10:25:28 GMT",
-      "snippet": "台股放量續漲，投信單日狂買 238 億！年底作帳行情提前開跑？ CMoney投資網誌",
-      "seed_topic": "台股大盤",
-      "topics": [
-        "台股大盤"
-      ],
-      "tone_score": 0,
-      "tone": "中性"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "台股 OR 加權指數 OR 外資 投信",
-      "title": "投信：近3次「限空令」實施後2周 台股上漲機率高 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LenZtWTJuNHVObFc3NzF0VjkxUFR5WkZnN01wR3dSTFF5OEhrRGVfcDU4RDItdFg0TnROLUY1TXJHbWpVaDlESmptc0VyUUY3T05GVFg0WUVmSGV2N0dj0gFkQVVfeXFMT19XaVdCUERTM0hyRWZvQWhvSkZ1UzZPeW8yU1RlcHFDZldheFdmTlBuRGZsbEZOZXRyLXA4a2FaZmVSa2x4T18xeC1ERmY5aXNua3lkY2pXQmdZZldZVkVYTmhBYQ?oc=5",
-      "source": "Google News",
-      "published": "Tue, 01 Dec 2026 09:44:56 GMT",
-      "snippet": "投信：近3次「限空令」實施後2周 台股上漲機率高 自由財經",
-      "seed_topic": "台股大盤",
-      "topics": [
-        "台股大盤"
-      ],
-      "tone_score": 0,
-      "tone": "中性"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "台股 OR 加權指數 OR 外資 投信",
-      "title": "三大法人買賣超– 外資買超(2408)南亞科、(3008)大立光，投信買超(2330)台積電、(2383)台光電，法人合計賣超1140.07億元(1106)｜豐雲學堂2026 年 11 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxPMDhRVVBBMWNxSzJPRy1uNUhob2Iyb2RZMHlXbGRpWUFJaFR5VnExSTFCZUhsSmc0NlZhR3RBQmNsbEJjQ213dXdaUVhLa1JPTE13cjhqempDYjNCSzBWeFhHT3BzNmg0SVhZTFpfSFN0QVRfamdhdEUxNjA0ejUtRXB6bUZtVEpOQ0dnMzZzRUhrN0VlZk5rcXRCZ3FfUzJZcndja0I0TWs5bVJYZ1ZjZ1kyUGUxQ3h2U1hLWFpRcVVzUTlSRHIzVFhHd1dWbHUtWi1YWWVGTGFycE9mcS13Y0x2LXVseDM4cUhUWThkR3ZnNnhGOU90QkxkY0otZ0F4VThmaFFIdTRxWFcxT0Q0Znh0bFdoUkRmWXFweEh0Mk5uX2FJWHNXWlpycGxIYzJ0N3RGWmt4VUhkdlk5RVMwQTZqUV9SR0hKdzZrdnNKa1JFNEUxeFFZeEJTMDlZeFdrRW9vU1pIbmR3LTliRHcyaGxSTm5OaDYxQ0hyRHRKNS1mWU1NaXl2R1VNX0h6dEJKTEhVTGVoc0x2eU5zNHJORnNJSW1tS01Rcm1hbVlNXzlNTWl2WUtjVGRCa0w4bEsyUTE4aUJtcXJLYWRCdHBVN2hDSTJVcEhkUnE1ZVV6QWFsSTNjUXQyQ3dSOTZrQ3FrbjJyNkNTOW1iMGRqejlGS3B2dEUtcl9ZN0lGeUdFT2VYRWtOTmRwUkItNWhERWVhQk5QMXBJcWZ3RE81Um9Fbm9ZTEpybXNUSFJzdV9UTzNMQW9hemxITVpHZkFBZGhaN2FkUEVOTnVuMWFYS1pXVTNBUW9qSDlhX2pfbg?oc=5",
-      "source": "Google News",
-      "published": "Tue, 01 Dec 2026 08:19:14 GMT",
-      "snippet": "三大法人買賣超– 外資買超(2408)南亞科、(3008)大立光，投信買超(2330)台積電、(2383)台光電，法人合計賣超1140.07億元(1106)｜豐雲學堂2026 年 11 月 永豐金證券",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "snippet": "三大法人買賣超 – 外資買超(6274)台燿、(8046)南電，投信買超(2330)台積電、(3711)日月光投控，法人合計賣超632.07億元 永豐金證券",
       "seed_topic": "台股大盤",
       "topics": [
         "半導體",
-        "記憶體",
+        "PCB/ABF",
         "台股大盤"
       ],
       "tone_score": 0,
@@ -431,16 +431,74 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "台股 OR 加權指數 OR 外資 投信",
-      "title": "三大法人買賣超 – 外資買超(6274)台燿、(8046)南電，投信買超(2330)台積電、(3711)日月光投控，法人合計賣超632.07億元 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxQUUtfZlBqODZrZ3JfSGt2eWZ6a1p5RGcxcjJBLWlFVDlZV3RNVnNYX19BTGhMTno5NXltZmtQSjRlYmwzY2ZiWnJISW1LV0RrcmFiam5iU3ZXLTNQUUF3UGFwcFc5aFVJcU4xakdPbC05dm56bEJhM0JUVTcwOXNSVHpaS1FfU0hyQ0pHS0RXMklDNi1CbnJrYjFXbkdaNHF6ZkJfdHRIdW9pZzgtVkg3bHpVMmpSbEJKZ2d2SjYyd3NNVk9veFNpWXRHb2FSSlRPdV9MMjNTOS0xOVEzdTkwZ3VTcHo4WVhCZTZPLXI2SnVBcGU1SzRNNEhRU2lxV2RaLVhkS3pURDlZcERuaUZzbVRJT1NRc29kQmNSQWJXNEZKSHpqd2VRZUo1cFFNaUVaZHdNRWs4Yjlqd0NyTTVLeWg5Z2lRd1FFRHFlTnE3dkVnaHlfaWh2Y2tkeUtpSGJuSlFtVVFUMHBXTGg2cm1vamRwR05HY3djRUJrMUZfMWoyUVR1LXQ4cWE3c2JFQ3VfemJRSUNhRGlQcl9PZkFtSXFNaGM5eHJjOVg1SkFPekE3ODZMX3B2b0ZKUGljX2tsYlM5SmNTVDJ3YjBhS1BTYTlWQXV4SGNaeFZ6bnc2dTVwM0xXSXRULU1ibmgzM0V3YjdzbnRobFVYTUcwVWR6ZTRYQmQwdE5PeEV4bEF6TlpleUt2dkdpRkFYRWJPa2RtQ0w4cl83WlFSTzVieFQ1Nk1nZks5akZjQlhIb2FhV3hwUjBCQTBrQTBXWXI2c1FUNUUtN3p4OUN5Q2FZMm5QUGVFZ3dMMHFiZXpF?oc=5",
+      "title": "《外資及投信4-4》本月累計，外資買超14.9357億元 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWNfOWV5c0h1SGIySV9QekRWblFPdWF5UVBJa3lGNVN0akc5eVJBZGRWYUdiTVp1LVB0aHFuNXV6QmtDTURtNFV0MmFEZHd4czJQWGF6amthMVJBUEYtdGxvUmNmTGMxY3plZTJSVVVIeEFOWDlEbXdnQ3c3SXppMGh5VWpSZzJQ?oc=5",
       "source": "Google News",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "snippet": "三大法人買賣超 – 外資買超(6274)台燿、(8046)南電，投信買超(2330)台積電、(3711)日月光投控，法人合計賣超632.07億元 永豐金證券",
+      "published": "Wed, 02 Dec 2026 07:46:00 GMT",
+      "snippet": "《外資及投信4-4》本月累計，外資買超14.9357億元 富聯網",
       "seed_topic": "台股大盤",
       "topics": [
-        "半導體",
-        "PCB/ABF",
         "台股大盤"
+      ],
+      "tone_score": 1,
+      "tone": "偏多"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "AI伺服器 OR NVIDIA OR GB200 OR CoWoS OR 散熱",
+      "title": "Nvidia攜手SpaceX打造太空AI超級電腦，預計2027年升空 - iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CWXM3eEdSNmk5c1FZQ0ZCS05OeHVxcTlsNnR4NWM3LTl2VDlQTU5VQVdyNWRWWmNJYU9paXI0UUw0Zk1IdGlKM2dCM19Ndw?oc=5",
+      "source": "Google News",
+      "published": "Wed, 02 Dec 2026 07:53:48 GMT",
+      "snippet": "Nvidia攜手SpaceX打造太空AI超級電腦，預計2027年升空 iThome",
+      "seed_topic": "AI伺服器",
+      "topics": [
+        "AI伺服器"
+      ],
+      "tone_score": 0,
+      "tone": "中性"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "AI伺服器 OR NVIDIA OR GB200 OR CoWoS OR 散熱",
+      "title": "仁寶規劃推出 NVIDIA Vera RTX PRO 伺服器 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvTjk4VWphR2c5X05FVW4yNm1laUduN1JQb0s2WlNSZW40eWxyNktiV1JrVHFEblY5RjdObG9HOFcwaER3NGxZY05FWHlUMzN0RTRoM0VEaVJCUdIBX0FVX3lxTE5oaGVuWnk0ZUg4UVlnY2RBYzZsMng4QWc0VHNkUjJCX1ZFSm1KUkk5LWJvcmp0bHNjVWs5MjBxZWNNMW1PbUZuVWtzUEFpcVNBZHNZV3l2VXAwWFhMYlJR?oc=5",
+      "source": "Google News",
+      "published": "Wed, 02 Dec 2026 06:41:25 GMT",
+      "snippet": "仁寶規劃推出 NVIDIA Vera RTX PRO 伺服器 經濟日報",
+      "seed_topic": "AI伺服器",
+      "topics": [
+        "AI伺服器"
+      ],
+      "tone_score": 0,
+      "tone": "中性"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "AI伺服器 OR NVIDIA OR GB200 OR CoWoS OR 散熱",
+      "title": "協易機（4533）跨入AI伺服器與低軌衛星題材 股價強勢上攻 - 理財周刊",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xX25QSlcwdHBrZ21HTHpJcGlGTVdScmgwNGR4V3c3VTRCWG5VNThTQ2p0Skh4SWMzeTBmaVhLQ1FBUnNzMU5WUzV0enRTSEx3QWtWdGs0SkJacnotX1RGTGlGVkRzMVVsdWpQRjRndw?oc=5",
+      "source": "Google News",
+      "published": "Wed, 02 Dec 2026 04:05:10 GMT",
+      "snippet": "協易機（4533）跨入AI伺服器與低軌衛星題材 股價強勢上攻 理財周刊",
+      "seed_topic": "AI伺服器",
+      "topics": [
+        "AI伺服器"
+      ],
+      "tone_score": 0,
+      "tone": "中性"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "AI伺服器 OR NVIDIA OR GB200 OR CoWoS OR 散熱",
+      "title": "AI晶片新冷戰：中國雲端巨頭急撤離Nvidia 數千億預算大轉向本土供應鏈 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ0RUVjVLNVBUTUo3cUMyTUlMQkdxS1A0S0k0VmkwWXpVVTEwNzZjcDNHbGpnQWdJbHVmNy1Yd25Vd1JZSlBUVnZGLW9NOUtjZ2JyWWJFQjlXcjdoTUVYZlpKc2plaTNVbjNjVkFnZHJNa0MxX2hZMUtDNkoxckQ4cE5PeUcta2toM2tSSXZn?oc=5",
+      "source": "Google News",
+      "published": "Wed, 02 Dec 2026 05:00:26 GMT",
+      "snippet": "AI晶片新冷戰：中國雲端巨頭急撤離Nvidia 數千億預算大轉向本土供應鏈 CMoney投資網誌",
+      "seed_topic": "AI伺服器",
+      "topics": [
+        "AI伺服器"
       ],
       "tone_score": 0,
       "tone": "中性"
@@ -453,38 +511,6 @@
       "source": "Google News",
       "published": "Tue, 01 Dec 2026 23:30:00 GMT",
       "snippet": "目標價喊出1,755元！「散熱大廠」美系ASIC新客戶12月開始出貨明年迎多家新客戶、ASIC營收占比有望超越GPU Yahoo股市",
-      "seed_topic": "AI伺服器",
-      "topics": [
-        "AI伺服器",
-        "半導體"
-      ],
-      "tone_score": 0,
-      "tone": "中性"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "AI伺服器 OR NVIDIA OR GB200 OR CoWoS OR 散熱",
-      "title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭 - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJaVVIYmxNcGVOSHZwcmo5ekpLeFhtblRING50VWYxdVBJTG9XbmFLWjBVc0x3RDFVWUEzM2lMNmV4MGdTOXA0alcwU1J2Rk5wUTI5dnBwaDktemw0NXN1QkgwaExNOU3SAWxBVV95cUxOUWtsQzhzZ2I1Q0dTcHp2SDRUOFVNZVp6MFpqNml5WXk1dHB5Mk4wS29FRlpyaFVNbVdhb1hoWXlhbDgzc1JmVnBFSThrN0lOWGhTOW1XN3pIaHdBQ1JjWVlyMDVXZXFwaUgxUHA?oc=5",
-      "source": "Google News",
-      "published": "Tue, 01 Dec 2026 08:15:11 GMT",
-      "snippet": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭 BBC",
-      "seed_topic": "AI伺服器",
-      "topics": [
-        "AI伺服器",
-        "利率/總經"
-      ],
-      "tone_score": 0,
-      "tone": "中性"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "AI伺服器 OR NVIDIA OR GB200 OR CoWoS OR 散熱",
-      "title": "高階AI伺服器明年出貨估倍增台積晶圓代工市占率逾7成背後數據分析師這麼說- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yVktoV1pnQS02XzFJcmR5YVZZOGllMzk4OU1pTWt2UHQxRmhiQ253QUt3ZXBWNm1PWU9HQ0JmQnh6V1FQSXJmTkFWS0J6dkxkWFJxcGdkUTdpc1NJOF93?oc=5",
-      "source": "Google News",
-      "published": "Tue, 01 Dec 2026 19:00:00 GMT",
-      "snippet": "高階AI伺服器明年出貨估倍增台積晶圓代工市占率逾7成背後數據分析師這麼說- 日報 工商時報",
       "seed_topic": "AI伺服器",
       "topics": [
         "AI伺服器",
@@ -511,44 +537,15 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "AI伺服器 OR NVIDIA OR GB200 OR CoWoS OR 散熱",
-      "title": "AI股回穩、Nvidia領軍反彈 納指、標普開月雙漲 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaVdiSnNGOEoyY0pLUi1wWks1alBRc0JGVjFXeHZGZktmSGdiYS1ldVFhdXE0eHRzUlRsa0tXY09xelBYSlg3RHYwRjZ1QnVxUXVxd3ZJTVNINFNnbTg4Qi1jcEVPQzBoczYxbkVsTG0yN1JGVXplcVBVVWtudDZYSGlBakZObXZNVWJxV1lR?oc=5",
+      "title": "高階AI伺服器明年出貨估倍增台積晶圓代工市占率逾7成背後數據分析師這麼說- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yVktoV1pnQS02XzFJcmR5YVZZOGllMzk4OU1pTWt2UHQxRmhiQ253QUt3ZXBWNm1PWU9HQ0JmQnh6V1FQSXJmTkFWS0J6dkxkWFJxcGdkUTdpc1NJOF93?oc=5",
       "source": "Google News",
-      "published": "Tue, 01 Dec 2026 21:38:29 GMT",
-      "snippet": "AI股回穩、Nvidia領軍反彈 納指、標普開月雙漲 CMoney投資網誌",
+      "published": "Tue, 01 Dec 2026 19:00:00 GMT",
+      "snippet": "高階AI伺服器明年出貨估倍增台積晶圓代工市占率逾7成背後數據分析師這麼說- 日報 工商時報",
       "seed_topic": "AI伺服器",
       "topics": [
-        "AI伺服器"
-      ],
-      "tone_score": 0,
-      "tone": "中性"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "AI伺服器 OR NVIDIA OR GB200 OR CoWoS OR 散熱",
-      "title": "NVIDIA攜手Cerebras拆解AI推論 搶攻AI代理低延遲商機 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JNWpSR2ZKeDBfZ3ZXaEpNWC1MOVBwdDJLbWgxZDktOVM4ZmRyYldDRGdNWElNMUNkNS1JWVNFNlJydFhXdFhrQlBxMnJrWVc0RHhLdUNWWnNwMjQ4UV92MkpsaktQbzlRSThV?oc=5",
-      "source": "Google News",
-      "published": "Wed, 02 Dec 2026 02:02:00 GMT",
-      "snippet": "NVIDIA攜手Cerebras拆解AI推論 搶攻AI代理低延遲商機 DIGITIMES",
-      "seed_topic": "AI伺服器",
-      "topics": [
-        "AI伺服器"
-      ],
-      "tone_score": 0,
-      "tone": "中性"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "AI伺服器 OR NVIDIA OR GB200 OR CoWoS OR 散熱",
-      "title": "Nvidia強化出口管制，將追蹤海外AI晶片部署位置 - iThome",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wZC1DbTZWdTBzTi1WalQ4Q1NJTExsZ1JYU3c3aGIzdEJobXMxYmk3eE9idGo1YklDYWoybjBDeHZiTlJmY2ZhaUNxb3VrUQ?oc=5",
-      "source": "Google News",
-      "published": "Tue, 01 Dec 2026 01:13:36 GMT",
-      "snippet": "Nvidia強化出口管制，將追蹤海外AI晶片部署位置 iThome",
-      "seed_topic": "AI伺服器",
-      "topics": [
-        "AI伺服器"
+        "AI伺服器",
+        "半導體"
       ],
       "tone_score": 0,
       "tone": "中性"
@@ -571,11 +568,11 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "AI伺服器 OR NVIDIA OR GB200 OR CoWoS OR 散熱",
-      "title": "美國商務部長將就Nvidia相關事宜在參議院金融委員會作證--Semafor - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IeURPV041T2pxUDFzYjRWOXR2WHY1Z2d1ZkUwSk1UNnprNW1FQVF0NUJEdms5cVpFMnMzQ3NKSHNESFFrWVJGMnVQeHZ5dEhSQWxLMVZLTXRDSnZBYkdzOEhocmdvNm5RUG9pX3pUWjl5SXZaeDJr?oc=5",
+      "title": "2027進軍太空算力！輝達推SpaceX AI伺服器，馬斯克：地球非常渺小 - 加密城市CryptoCity",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvZkZBYkQ5akhPWUQtLW1heTZMNHhUR1ZrR2wzZmJSSHhJS01WN0FqRHFIOTByYThwR05RMk5HQkxiVGRrbmVfSmZDMDlsRE5PbnVTUzk2WUMxNzcxcWxmaFBaSzlBZzBxNTQ2a1FOOUk?oc=5",
       "source": "Google News",
-      "published": "Wed, 02 Dec 2026 01:53:26 GMT",
-      "snippet": "美國商務部長將就Nvidia相關事宜在參議院金融委員會作證--Semafor TradingView",
+      "published": "Wed, 02 Dec 2026 05:54:25 GMT",
+      "snippet": "2027進軍太空算力！輝達推SpaceX AI伺服器，馬斯克：地球非常渺小 加密城市CryptoCity",
       "seed_topic": "AI伺服器",
       "topics": [
         "AI伺服器"
@@ -586,14 +583,46 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "AI伺服器 OR NVIDIA OR GB200 OR CoWoS OR 散熱",
-      "title": "協易機（4533）跨入AI伺服器與低軌衛星題材 股價強勢上攻 - 台灣好新聞",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQbVJvY0JTaWJrZUFrMlo0WmFadi13ckkxNG1CYURnWUhYckZDMmYzTWl0ai10bmRWZzhBMnBadWhCZDBQUDNGS1Z6NEc5dm1tb2RTNEdBZDV2WFROQ0tJdFdtYlFySEU2VkduZlduMUh4ekNRampyRXBQV0hEMjc5Wnp6VkE3WlBVNXZ6ZkxKQUthUXR1ckhuMkFERk1JMWcycDdJVTFTbjZhYUtKMGtObTNsUkRWNmhyM2k3S1RBTmZoOGpzY1N1S0lkOU9ianNoaXBqb1N3X1U0VC1fYkdFOERab3l0bXp4eFliTUZaalJnNE1LamVpbDZNS0M1bFZVRjl5TnZuQ0MwUk1ZLUo3MHpaQlExZUMyR2RzTml1eDZiQXVvWHlnNGVDQi1kVDBTNlEtV2JKWE5nYVhsNk5nR2IwNGlRelo1dHFmZ1J0NERtUk5Bc1RCYWdmVFBfSzUzYlVQb2xRc2ItNS1oc2c?oc=5",
+      "title": "美國商務部長確定出席NVIDIA聽證會 說明AI晶片出口監管 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95ejJ6OGcza3F2SWZSWU01NDRNS0FuQ0p6UmlwLXhzSzFrMTJFaWl5MTN5S0t6LWlCa2tYWmFrZ3FSMWU1SWo1OEZCdF9ORFJTRzhkTzdibUkwMUs2M2VIc2xfWFhnTlAxRjIw?oc=5",
       "source": "Google News",
-      "published": "Wed, 02 Dec 2026 04:33:06 GMT",
-      "snippet": "協易機（4533）跨入AI伺服器與低軌衛星題材 股價強勢上攻 台灣好新聞",
+      "published": "Wed, 02 Dec 2026 03:54:00 GMT",
+      "snippet": "美國商務部長確定出席NVIDIA聽證會 說明AI晶片出口監管 DIGITIMES",
       "seed_topic": "AI伺服器",
       "topics": [
         "AI伺服器"
+      ],
+      "tone_score": 0,
+      "tone": "中性"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "台積電 OR 半導體 OR 晶圓 OR IC設計",
+      "title": "台積電下一戰是「記憶體牆」！光靠先進製程已不夠，專家解析AI如何改寫晶圓代工模式 - 數位時代",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HRW50OUYtTlJ6bGdTZzVSTEc2TjBnaTBXaUNYNUhGSk5WejFkMldwa3Yzd3Bld3lVOWZhSW10dEkxdE94ekVhcS10aUx6eXF1MjJOVS1NTzVqWGNDVFNaNGdGWXA1dw?oc=5",
+      "source": "Google News",
+      "published": "Wed, 02 Dec 2026 05:11:40 GMT",
+      "snippet": "台積電下一戰是「記憶體牆」！光靠先進製程已不夠，專家解析AI如何改寫晶圓代工模式 數位時代",
+      "seed_topic": "半導體",
+      "topics": [
+        "半導體",
+        "記憶體"
+      ],
+      "tone_score": 0,
+      "tone": "中性"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "台積電 OR 半導體 OR 晶圓 OR IC設計",
+      "title": "輝達揪台積電、鴻海組AI國家隊 估創30萬就業機會 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQMlhUd0ZTWXZybjNHaWdSOVYyd2pFTVEzeHNsSmtteHAyVV9YdmVIbWxhSHFRMGJIaU83WHN6NzN6QjY1UVVHTkVHWmxRMDBiV3psQzBaMnEzWUoycGl0Yl8xRXVGWlRTT2s1ZnVIdExRNGpKUmxxNFB2QURYaGp4QVBUYWZZdllGRms3Y2JTNjNmb2pJTEJlZUltNW51b3FBSGRnY2dia2podTBzOTk0bEZYeWhvTGUwZ3JpcHZ1MW1qSjV5ZkJEenJVTjFOb1FtZXI2WTMxVDZDYlNNQm5UaFBlbl93cTBTR0o0VzlqWkxSRFBfWXJpdlhRUnhITURfWjI0Mi1aaERtZkF5cmprbFVoTFpNa2ZmcVZnSC1kd2VGTl96dnpqQXZmc3B5NGFPek5zaHVTNnpJRllENUhBNkl1eU1nRDA?oc=5",
+      "source": "Google News",
+      "published": "Wed, 02 Dec 2026 01:55:03 GMT",
+      "snippet": "輝達揪台積電、鴻海組AI國家隊 估創30萬就業機會 Yahoo股市",
+      "seed_topic": "半導體",
+      "topics": [
+        "AI伺服器",
+        "半導體"
       ],
       "tone_score": 0,
       "tone": "中性"
@@ -617,11 +646,11 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "台積電 OR 半導體 OR 晶圓 OR IC設計",
-      "title": "股神巴菲特辭世！一句「地緣政治」賣光台積電 錯失8700億元成生涯遺憾 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxNbFNjOG94bkRBMno5UFluMm5tWmpRYXZ0b3BPMXFDanc3dmlQUGtGaExUWTNad3p1OXE5TkYwMWFlUm12d3k5eXRNSkpvd2Zfb21RVzFEOWprZHpwaVZxOXV2UUlibENlTjhONWl2anFkbzdpcERWa3hkQXYySTZOOUNHREg1V0JNM3piN1VmWHpnRkRVekxMR1p1dGgwWDU3ekwyS1hJVDBXczNpXzV5WER2RUNYLUlxcFhaZnVMVnM4Uk5kOHBoU0hKelc0bDBnLVdXeGVGREtCbkVuTm1KN2w0ZjFhX3FZcjVyQklEcEdIM19BRkpCS3VOc0JmdFFMTDd0OFd0a2lMbEFqbWRhZXJRMTB3elBkQzJOWkJZT2Q4eHBodldZSnMzSXFuRm1jOFI2NjY3YWczVnBaWFh0dTdybzBVOVhmclg0ekVtVldWMG5Od3NKb25YVl9pV295YThpUmZaVEdHR2RMODljeVFUc0hMQ3NuNFR5c2d0M1htbUJMVTVNQVFqRVFidy1kcUFTRlZFRGp5UXpSc2Y0bTU0d19TOW15VkVSLV95SlFRM2xIR0NQbW5tcE83V3Q1NDNXQ3NWZ3VpZw?oc=5",
+      "title": "台積電在內！半導體產業崩盤 外媒點名「這3檔贏家」反而值得買進 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5SGZsX28wSXNDUDl5UnBlQTJ6Qms3YnlIYlhTbjM5OFl5TjJyYVdBLXJndFY4X053OFVuOUhhVGlfdEI3OE1CMWYzeXo1RVk4YWNLTVhmbG8tYWFqUHdB0gFkQVVfeXFMUHpHNC1pa2ZVVElZZ2RSWGQ3aDRjXzUtQXU2ckNHYklQMFV4LUpyVU5pbHhrSjNCNGtTRWQySlllWmFBczlKaXdkZHI0MnQtcHVwcDZMQXpsRi1PVUR5dGVUNjl3TQ?oc=5",
       "source": "Google News",
-      "published": "Wed, 02 Dec 2026 04:07:07 GMT",
-      "snippet": "股神巴菲特辭世！一句「地緣政治」賣光台積電 錯失8700億元成生涯遺憾 Yahoo股市",
+      "published": "Wed, 02 Dec 2026 05:43:55 GMT",
+      "snippet": "台積電在內！半導體產業崩盤 外媒點名「這3檔贏家」反而值得買進 自由財經",
       "seed_topic": "半導體",
       "topics": [
         "半導體"
@@ -648,11 +677,11 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "台積電 OR 半導體 OR 晶圓 OR IC設計",
-      "title": "半導體產業年度盛會SEMICON Japan將在東京登場展出量子運算、先進封裝與次世代半導體技術 - 信傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wWEdpSTZmVnh4R054T015OF9rMmZKSjJaX1d6WjNBUWc3N2ZROGk0RHNhR2hTTTFRcWZMRVhpSlprU1pvUFNVMG9ONHFCU1BINVJxcDB6VW8wUQ?oc=5",
+      "title": "台積電免去澳洲設廠？詹方冠：台灣不能只有半導體 曝台澳紐擴大關鍵礦物與無人機合作 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QQWdBUHBfLVd3Zks3OWs2UGd4dTNhSThBY3JKQ3pCT09sR3dPTmxPR05kNU5hMmFHTmJCSUVNblFya0NOdGtjZS16TElTenM?oc=5",
       "source": "Google News",
-      "published": "Wed, 02 Dec 2026 00:05:42 GMT",
-      "snippet": "半導體產業年度盛會SEMICON Japan將在東京登場展出量子運算、先進封裝與次世代半導體技術 信傳媒",
+      "published": "Wed, 02 Dec 2026 07:44:07 GMT",
+      "snippet": "台積電免去澳洲設廠？詹方冠：台灣不能只有半導體 曝台澳紐擴大關鍵礦物與無人機合作 鉅亨網",
       "seed_topic": "半導體",
       "topics": [
         "半導體"
@@ -663,11 +692,27 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "台積電 OR 半導體 OR 晶圓 OR IC設計",
-      "title": "台積電擬226億赴美 國台辦：甘當提款機 - 中國評論新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5SVIwd0RDOVlyQm9fWnAyaGNqdV8yeElocHdVeW1SMHdOYmo4c2FNUnN4UHVpM2taUHNXSXQ4dzBzbEJrbU15MTV2RE1BUXJJaEJ5dnhmTHQ0Y3BKQ01OaGtPZ2t2RUtXQ3p2cA?oc=5",
+      "title": "台積電先進製程版圖亮相！輝達將超車蘋果搶下台積電 A16 首發 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGdYVl9yTGdhX2lrODM1SzlteldQY21nLXBsdWJyZnNmV082ZFhfTjZ6NDlid3lqNUtZa3BUaHhnemlXMVotQnVveDFNeWV1dGM1T0tmV1RqUHVCNk9CSjVqOGxZSWFhWkdESlJxSFhTZWtaZGNTS2d4LU1CUmhSWno1eVpRdXZ6NnkwdzlOV1pYSkJkS0xuMkhXbnFRSDA?oc=5",
       "source": "Google News",
-      "published": "Wed, 02 Dec 2026 03:40:30 GMT",
-      "snippet": "台積電擬226億赴美 國台辦：甘當提款機 中國評論新聞",
+      "published": "Wed, 02 Dec 2026 03:52:25 GMT",
+      "snippet": "台積電先進製程版圖亮相！輝達將超車蘋果搶下台積電 A16 首發 TechNews 科技新報",
+      "seed_topic": "半導體",
+      "topics": [
+        "AI伺服器",
+        "半導體"
+      ],
+      "tone_score": 0,
+      "tone": "中性"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "台積電 OR 半導體 OR 晶圓 OR IC設計",
+      "title": "保泰精密EUV Pellicle關鍵技術 獲半導體大廠訂單 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hcmFERkt4V1duQjZiX3VkdFR3WHNMaVViUTVyT3V2X0U5YWJ0WFVpNUI5Umk2TFV1cjZKUkMwWlJjSE5zZVRocmxjQmhGaWxhT3p3Yjd3QnpNUQ?oc=5",
+      "source": "Google News",
+      "published": "Wed, 02 Dec 2026 05:16:29 GMT",
+      "snippet": "保泰精密EUV Pellicle關鍵技術 獲半導體大廠訂單 中央社 CNA",
       "seed_topic": "半導體",
       "topics": [
         "半導體"
@@ -694,47 +739,14 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "台積電 OR 半導體 OR 晶圓 OR IC設計",
-      "title": "台積電先進製程版圖亮相！輝達將超車蘋果搶下台積電 A16 首發 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGdYVl9yTGdhX2lrODM1SzlteldQY21nLXBsdWJyZnNmV082ZFhfTjZ6NDlid3lqNUtZa3BUaHhnemlXMVotQnVveDFNeWV1dGM1T0tmV1RqUHVCNk9CSjVqOGxZSWFhWkdESlJxSFhTZWtaZGNTS2d4LU1CUmhSWno1eVpRdXZ6NnkwdzlOV1pYSkJkS0xuMkhXbnFRSDA?oc=5",
+      "title": "台積電稱霸全球跟政府無關？紐時揭台灣半導體成功秘辛：扶植而不干預 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxOVWRwOVkwSEJrWlYxUDRfdUV4OHd3VlZQUmZ1RFpSUG5DcUVkWGZyZGtnUjkzZXFCeXhtX2puOGl0Y19aazB2Z3hGOGhDSzlnR3d2UlRaWjEwdG9UaS1tU0k0RGlEMElKN0lNd1lLWmZDVmdGbWtwN2NZVm5MOW1sckpzOHFqWS1fUDdpVldLUzJCM29HUmNvTlRqT1Y5clRqNmwyZ1YtOXNPWTBNOXIzY0Y4QTVBdmhzYzBEYzBwa25EYk5xM0ZsWHhDZERfMlVRcjJwaHR3UzNfS3g0REQzVVA0SUdEcFpwYlFKb0VqNVhObnVhdmdFZE5IVDZWRDhsZnJMQjdwbmJOOXdiZXZmY3JOWktxMlFaUnFfTEkyWG5LWXBvQ2FGNXZTY19PLUd4ODZNY2lCd05Ya1FkenNrNnlBazRRX280Y3g3T0xjM09uU0FxX1Jrd2YwQnUxaTBzUm5iR25LazUzSngtZVQwZlJ5YUUyOHR2dndLbFVMVXpac2ViNll0eV90WW5Kdk4tNVpkbXdjdDc4N09nMG4tMzlacmdkSFdBb0VicHdTMFUtbTNpb1FXUXJvamNzV2M4aHFCajR3?oc=5",
       "source": "Google News",
-      "published": "Wed, 02 Dec 2026 03:52:25 GMT",
-      "snippet": "台積電先進製程版圖亮相！輝達將超車蘋果搶下台積電 A16 首發 TechNews 科技新報",
+      "published": "Wed, 02 Dec 2026 04:57:12 GMT",
+      "snippet": "台積電稱霸全球跟政府無關？紐時揭台灣半導體成功秘辛：扶植而不干預 Yahoo股市",
       "seed_topic": "半導體",
       "topics": [
-        "AI伺服器",
         "半導體"
-      ],
-      "tone_score": 0,
-      "tone": "中性"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "台積電 OR 半導體 OR 晶圓 OR IC設計",
-      "title": "快訊／台積電漲65元至2345 台股漲1072點來到42612點 - ETtoday財經雲",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mZFB5eHQ4bjRYUjg0NXdDM3BWdlFWSV9oOGtVX2hrUFR4SS0zclJsbzNJei1nd2VJajR5UE9pNUNMbEpOWEJ1NE9Zb0ZUZzBzYmfSAVBBVV95cUxNMnR3ME5BYnRPOGpBajZsVGJzUm16bU5CZDYwMlhqaEsxMGYyb2RvUXRCR0tHa1hybUtEa2MtbjQyam9EdG1sMF92UGtOUWxTTg?oc=5",
-      "source": "Google News",
-      "published": "Wed, 02 Dec 2026 04:09:32 GMT",
-      "snippet": "快訊／台積電漲65元至2345 台股漲1072點來到42612點 ETtoday財經雲",
-      "seed_topic": "半導體",
-      "topics": [
-        "半導體",
-        "台股大盤"
-      ],
-      "tone_score": 0,
-      "tone": "中性"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "台積電 OR 半導體 OR 晶圓 OR IC設計",
-      "title": "台積電下一戰是「記憶體牆」！光靠先進製程已不夠，專家解析AI如何改寫晶圓代工模式 - 數位時代",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HRW50OUYtTlJ6bGdTZzVSTEc2TjBnaTBXaUNYNUhGSk5WejFkMldwa3Yzd3Bld3lVOWZhSW10dEkxdE94ekVhcS10aUx6eXF1MjJOVS1NTzVqWGNDVFNaNGdGWXA1dw?oc=5",
-      "source": "Google News",
-      "published": "Tue, 01 Dec 2026 23:15:25 GMT",
-      "snippet": "台積電下一戰是「記憶體牆」！光靠先進製程已不夠，專家解析AI如何改寫晶圓代工模式 數位時代",
-      "seed_topic": "半導體",
-      "topics": [
-        "半導體",
-        "記憶體"
       ],
       "tone_score": 0,
       "tone": "中性"
@@ -747,6 +759,36 @@
       "source": "Google News",
       "published": "Wed, 02 Dec 2026 03:01:45 GMT",
       "snippet": "2027高階ABF載板迎來賣方市場？AI載板「供需時間差」紅利全解讀｜股市話題｜豐雲學堂2026 年 12 月 永豐金證券",
+      "seed_topic": "PCB/ABF",
+      "topics": [
+        "PCB/ABF"
+      ],
+      "tone_score": 0,
+      "tone": "中性"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "PCB OR ABF OR 載板 OR 南電 OR 欣興",
+      "title": "AWS Trainium4 概念股有哪些？4 家台廠的 PCB、載板與材料分工 - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oeDdaY2lmV3FzYUp6VlFCS2lpd3hUZndCeUN6ak9Xa0QwMHM5enVEYkd2SVN6RDVUUWY2SlRla05rV2RmWUdsUV9aQ2w2T0ItanBIQXd1eFBKNmVZdDNvVk9NV21vQQ?oc=5",
+      "source": "Google News",
+      "published": "Wed, 02 Dec 2026 06:50:45 GMT",
+      "snippet": "AWS Trainium4 概念股有哪些？4 家台廠的 PCB、載板與材料分工 口袋證券",
+      "seed_topic": "PCB/ABF",
+      "topics": [
+        "PCB/ABF"
+      ],
+      "tone_score": 0,
+      "tone": "中性"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "PCB OR ABF OR 載板 OR 南電 OR 欣興",
+      "title": "「瑤池金母」成分股變動！ 新增這檔ABF載板 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TOWVUdVVQUVpjZXIzenBMYmJGdzFYY0hacmx3TUdkOVdIcjVKc1R1SjJXVjJoZERyRDJiWjRMRDR2N1M4cEpSMnd5ZXJxS0dKRElvNklWR2p0UVZnRk5z0gFkQVVfeXFMUE5fQUZFZFJPcERCak1DeHdOd0U4Yk4zUHFSUmlHZlFjN3lqMm9NMFJlOURodWZCZ0NYNzZRbW4wb1pyd0xtNEpKWUh4ajVhbUlrcEdsbWhDZk13RnBhY014LWNqeQ?oc=5",
+      "source": "Google News",
+      "published": "Wed, 02 Dec 2026 05:03:13 GMT",
+      "snippet": "「瑤池金母」成分股變動！ 新增這檔ABF載板 自由財經",
       "seed_topic": "PCB/ABF",
       "topics": [
         "PCB/ABF"
@@ -780,6 +822,21 @@
       "seed_topic": "PCB/ABF",
       "topics": [
         "AI伺服器",
+        "PCB/ABF"
+      ],
+      "tone_score": 0,
+      "tone": "中性"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "PCB OR ABF OR 載板 OR 南電 OR 欣興",
+      "title": "三雄慘遭血洗 PCB族群集體跳綠海 「這檔小兵」漲停成紅玫瑰 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50bjNCOGtHYXlqcmZqMnFtNlJ0MWZGTjY0NTFaUWY2cDdNZExIVksxME10empZWlZ0VXJnLS1JSUszZDJ3OVhBZkFUdw?oc=5",
+      "source": "Google News",
+      "published": "Wed, 02 Dec 2026 03:44:46 GMT",
+      "snippet": "三雄慘遭血洗 PCB族群集體跳綠海 「這檔小兵」漲停成紅玫瑰 三立新聞",
+      "seed_topic": "PCB/ABF",
+      "topics": [
         "PCB/ABF"
       ],
       "tone_score": 0,
@@ -849,45 +906,15 @@
     },
     {
       "source_engine": "GoogleNewsRSS",
-      "query": "PCB OR ABF OR 載板 OR 南電 OR 欣興",
-      "title": "日本Ibiden宣布增建4廠 台載板廠早擴產贏先機 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBibDRuajA5NUlwMk9qcDg1cXVWVjMzbjZiNnZPa2xhVDlWRVZzOGlHbVFrYTQ4ZE52QkRDWjdpN3prV2tiN0FYNVZFQndaQk8tVXRUZXZB0gFbQVVfeXFMUGVOVlREZEdnaWVNeTZNWlN4c3ZCdWJ6REgzdFJHaENQcE01QnU2QlBaYkdxUzdwNHNCUm5qQjJjdG9INDVRamtoS002NXBEc1dRRU9rdXpOdkdKZw?oc=5",
+      "query": "記憶體 OR DRAM OR HBM OR NAND",
+      "title": "高盛示警NAND明年底恐跌20%至25%！DRAM漲勢也將放緩 中美雲端需求出現分歧 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwNHRsaDFTWkU2WUZ2MkUwNmNralY3ZEhyazBlTlV2MUpUVU5FR1ZWVmVNcFlFVzgweGZRbG9fUXdHQzdCX3R4MnZMWTh4SGc?oc=5",
       "source": "Google News",
-      "published": "Tue, 01 Dec 2026 21:30:00 GMT",
-      "snippet": "日本Ibiden宣布增建4廠 台載板廠早擴產贏先機 自由財經",
-      "seed_topic": "PCB/ABF",
+      "published": "Wed, 02 Dec 2026 00:40:05 GMT",
+      "snippet": "高盛示警NAND明年底恐跌20%至25%！DRAM漲勢也將放緩 中美雲端需求出現分歧 鉅亨網",
+      "seed_topic": "記憶體",
       "topics": [
-        "PCB/ABF"
-      ],
-      "tone_score": 1,
-      "tone": "偏多"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "PCB OR ABF OR 載板 OR 南電 OR 欣興",
-      "title": "A股PCB概念股集體上升，南亞新材升8%，生益科技升超4% - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NbjlrTmtpNENiTWtIbjFNbjN1b0VWbm4tUDZTdE9SWjFIWUVxRnNOeGF2RGFTLXBpOGdqOENwOE1PTnotVGhrZHh0WnFqcjZ4d0FKNDBMY25WSkFKY3BLM2tTaEV0MUZhcmc?oc=5",
-      "source": "Google News",
-      "published": "Wed, 02 Dec 2026 02:19:11 GMT",
-      "snippet": "A股PCB概念股集體上升，南亞新材升8%，生益科技升超4% TradingView",
-      "seed_topic": "PCB/ABF",
-      "topics": [
-        "PCB/ABF"
-      ],
-      "tone_score": 0,
-      "tone": "中性"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "PCB OR ABF OR 載板 OR 南電 OR 欣興",
-      "title": "今日最夯股／欣興漲停亮燈 ABF 供不應求、缺口看到2028年 | 市場焦點 | 證券 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1TkdzN0h3b0hVMDRkZFE0OVRHeGFNZnk1bWw4a0lRV2N0dnF5YUlzNXpIUmoxT3d1ZlVxbUpvbGp5ZXphZXFzWTdmaktEbE9vNkFLdkFnWUgtQQ?oc=5",
-      "source": "Google News",
-      "published": "Mon, 30 Nov 2026 11:43:36 GMT",
-      "snippet": "今日最夯股／欣興漲停亮燈 ABF 供不應求、缺口看到2028年 | 市場焦點 | 證券 經濟日報",
-      "seed_topic": "PCB/ABF",
-      "topics": [
-        "PCB/ABF"
+        "記憶體"
       ],
       "tone_score": 0,
       "tone": "中性"
@@ -900,21 +927,6 @@
       "source": "Google News",
       "published": "Mon, 30 Nov 2026 08:00:00 GMT",
       "snippet": "DRAM與NAND景氣分歧，2027年記憶體行情恐轉向，南亞科、群聯誰將受到衝擊？｜股市話題｜豐雲學堂2026 年 11 月 永豐金證券",
-      "seed_topic": "記憶體",
-      "topics": [
-        "記憶體"
-      ],
-      "tone_score": 0,
-      "tone": "中性"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "記憶體 OR DRAM OR HBM OR NAND",
-      "title": "AI記憶體需求看不到盡頭！美光：未來兩年供應更吃緊 DRAM價格走揚、NAND合約價略降 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12Q1BnVURPMW1CNWVCcXVGcmdLSGQ2V2JiVlZKa19QZWNfU2hGMGVYUXlUeHhLcnBZeEY2SkZtSG8xME41QXlGX2NDTmU3WFE?oc=5",
-      "source": "Google News",
-      "published": "Wed, 02 Dec 2026 03:30:09 GMT",
-      "snippet": "AI記憶體需求看不到盡頭！美光：未來兩年供應更吃緊 DRAM價格走揚、NAND合約價略降 鉅亨網",
       "seed_topic": "記憶體",
       "topics": [
         "記憶體"
@@ -940,11 +952,11 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "記憶體 OR DRAM OR HBM OR NAND",
-      "title": "AI 帶動企業級 SSD 需求，NAND 快閃記憶體 2026 年第三季營收季增 23% 創新高 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTDJSNHFKZ0R6ZzNzX25icDhpVmV2bmNtTGFUU1Rwd21xRHg3bEhGcVpoNGxLZUM5N3l1eW1oT3VBaTdweWxpcjJsMFZmZXZVcXBaUnNPRDhDVGl2bGtjQWpLUHA3U2dFRzdZeGdLbWlJOE5HV1d1YzM0c0MyYzRVdTc3MEFjcGdUVnF5ajFOZW9PQVhhQmlZYVdlUUZOUHpRWkFRajVUY09lMUpvOEtz?oc=5",
+      "title": "全球Q3 NAND營收季增23％創新高 長江存儲連兩季位元出貨居第三 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyWUk4M0o3bGx1RVIzWXpnbFhEd25qVFoxT3Q0LUZxQkhVMlVXcng0Vm5zY2hkYlh5SklVS3BvMm4zYWdxMDNWckdPaDJfS1hMeGU0RUZTSzI?oc=5",
       "source": "Google News",
-      "published": "Wed, 02 Dec 2026 02:22:03 GMT",
-      "snippet": "AI 帶動企業級 SSD 需求，NAND 快閃記憶體 2026 年第三季營收季增 23% 創新高 TechNews 科技新報",
+      "published": "Wed, 02 Dec 2026 07:49:05 GMT",
+      "snippet": "全球Q3 NAND營收季增23％創新高 長江存儲連兩季位元出貨居第三 自由時報",
       "seed_topic": "記憶體",
       "topics": [
         "記憶體"
@@ -970,11 +982,11 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "記憶體 OR DRAM OR HBM OR NAND",
-      "title": "被問明年記憶體還會不會漲「我也不會算命」…供應鏈搭獲利列車、差距開始浮現！轉折點後誰還能賺？ - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxQYkkwekg5cUR6R0RaQTI5aFFiSUVHQWZfVW5EZDFIN0tLSERmazZUTTJJYmd6ekNINmdRTzZlYVI3eC14Sm1YNk8zdVhGY1B6Mjl5T0tudC1IVWtFSnkzekQ1dnJWclgzT085V0l4cktNaDB3WEV2RC01M0xUQ0FIUzg2TlkyaXpTMml5VGRUMGRuNTR3cXhtMG1CSEdUcTh1dnFrTno4eXFuak8zMldoODg5Tl9jSDlxR0VidENkdXBGQkU0aWZZZ1Nhbk1KUm95N01fVVlaa3REeGRPQjN1bndmenljT1o1QThoVVgzNGgtOEptYjBzMG1mYlBmYks0QnlPc1VkTFZSQmI5eE9fQXZ1QjhMRTJYSDJmVG5fTnFkZlhRdDdzcFgtblFiUExtWlBnVzBURzNDbng5RzFmZjc2bHhQdUdxVERfR2w2Z2VOVWhqVnZBN2ViOUt1R3FLUnp2bU5qU0NlbmYtS0kzQXIzQ1JzTy1LbmJtNWp3VUFGRTg1LUliVUkxeG5XTldBWGFPTW1ybTkzd21RcHhQLXl0NFZaRjdSMHRXb1RlOXNFN0JGWFk3ZXFYMWVjeFlsRndjZGloZEo4bUh1TERnM1YzTU9EdU1paThNOWRqU1daNERQRGpzX193d1Frb0U5bjdVNDZWR3kweFRCcWlObnk1UExsU2lVbjd6LVRNbWMtQm9Jc0FkRXotTjJEbEFZa25wUkZYMnE3aF93WE9iV0lPb1JHa0pO?oc=5",
+      "title": "三星、SK海力士傳採長江存儲專利 全球記憶體新變局？ - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HLVhPSngxSHpWa3FqdXdiYjQ4TTVjVVM0S3J2X213VjJULTJqSzIwN1UtMXZGanNOTnlMYjhQSnp4QzV6REhUVnFQTmc4UHh4TFJaZEhyRHBYcWFIa0J3?oc=5",
       "source": "Google News",
-      "published": "Wed, 02 Dec 2026 04:04:38 GMT",
-      "snippet": "被問明年記憶體還會不會漲「我也不會算命」…供應鏈搭獲利列車、差距開始浮現！轉折點後誰還能賺？ Yahoo新聞",
+      "published": "Wed, 02 Dec 2026 07:33:00 GMT",
+      "snippet": "三星、SK海力士傳採長江存儲專利 全球記憶體新變局？ 工商時報",
       "seed_topic": "記憶體",
       "topics": [
         "記憶體"
@@ -985,11 +997,11 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "記憶體 OR DRAM OR HBM OR NAND",
-      "title": "DRAM第四季合約價 季增逾15％ - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwajJ2RTRDd1ZDWUFvd0UwMTFBUDRlMFRsQ2w5Z2JtZ0pZcFpDREJfWWdjSXNTLTdjUEJtNTkxd2ZqbFBiMG1pblRVVUpRZGpnM3JieWhlaHRzVnNZTW5B?oc=5",
+      "title": "AI 帶動企業級 SSD 需求，NAND 快閃記憶體 2026 年第三季營收季增 23% 創新高 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTDJSNHFKZ0R6ZzNzX25icDhpVmV2bmNtTGFUU1Rwd21xRHg3bEhGcVpoNGxLZUM5N3l1eW1oT3VBaTdweWxpcjJsMFZmZXZVcXBaUnNPRDhDVGl2bGtjQWpLUHA3U2dFRzdZeGdLbWlJOE5HV1d1YzM0c0MyYzRVdTc3MEFjcGdUVnF5ajFOZW9PQVhhQmlZYVdlUUZOUHpRWkFRajVUY09lMUpvOEtz?oc=5",
       "source": "Google News",
-      "published": "Tue, 01 Dec 2026 19:00:00 GMT",
-      "snippet": "DRAM第四季合約價 季增逾15％ 工商時報",
+      "published": "Wed, 02 Dec 2026 02:22:03 GMT",
+      "snippet": "AI 帶動企業級 SSD 需求，NAND 快閃記憶體 2026 年第三季營收季增 23% 創新高 TechNews 科技新報",
       "seed_topic": "記憶體",
       "topics": [
         "記憶體"
@@ -1000,11 +1012,11 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "記憶體 OR DRAM OR HBM OR NAND",
-      "title": "三星 430 層快閃記憶體轉向 傳鎖定高階端側 AI 裝置 - 商傳媒",
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQRk1xVk1KYm9vV1QwSjA4QWpsUk55Sm1MdlJHNkp2TUd6cUFfckUweThGOWhrbXp6MWNBME1yNzZZYzJZS2dGMEVSUF9zaDJpbDBtOHFWMjRpSnNMUm1hb1N4Z1lTSmZOcFJWeXllSERKWFFZZzIwazRGS1VGVTNnY2dabENOdTViYTQyV2Q1bzlQazN0dlhGOF8zX29UODBUMUpFNTZEYnJpRkl1R3I2YVBCYVY5SmhlR0Y3TFVKTGZnLUVoR1VPNGRFbnpBaUZDV3JsNWIxX0ZaYUkxZ0RZT1Z6b2t1STlLcUZIQ19yX3hOQWhuZ0djVUpVVE8ya3oyM2tVbDd0OG1qUzZUclZXWm9JdTV2NTA2U2FXbTRpN0RrNWRHaV8xSjBMOENTQjFPM3dwV2VyenR6V2RXRGlOSHV3TDFNOHNvbEF2b0NCTlRVYjZWRHZOUjJFa1dMWVVKeWc?oc=5",
+      "title": "別人吃肉它喝湯？記憶體族群全數起飛 唯獨「這檔」脫隊走跌 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BVXZiQ0c2RHV4NXJRSUZVejR2eVhkTmg0OXh2YjU4T3FCYXR0WlloV0k5MUlNTU9WaFBXbTNDMnRwOU9QQnVPRnRCUQ?oc=5",
       "source": "Google News",
-      "published": "Wed, 02 Dec 2026 02:42:34 GMT",
-      "snippet": "三星 430 層快閃記憶體轉向 傳鎖定高階端側 AI 裝置 商傳媒",
+      "published": "Wed, 02 Dec 2026 01:44:24 GMT",
+      "snippet": "別人吃肉它喝湯？記憶體族群全數起飛 唯獨「這檔」脫隊走跌 三立新聞",
       "seed_topic": "記憶體",
       "topics": [
         "記憶體"
@@ -1015,11 +1027,11 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "記憶體 OR DRAM OR HBM OR NAND",
-      "title": "GPU不是AI瓶頸！群聯憑什麼說記憶體才是AI普及的生死線？ - 天下雜誌",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pYmVvYWxnUjQwUlJMaVdDX01jejZTNzhOTUlsWF84Nm5Sb2g5OGJaM2NkemdjX0ZhNDhkNldvcEFZMnVqbmo4ZG9WZ2s3dE5OZHc?oc=5",
+      "title": "記憶體漲不動了？ DDR4跌2.66% NAND單週重挫8.18% - 東森電視",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kRTlxR08yckVOUWU2X081eFpyVkZQcjBDOXZPUFlZLTRFMnZsamVPb0RiR1Mya3dFbEFmaUZVM0lpN21TekdLOXlMclZ1cEtzUFRQbnljYWhWZw?oc=5",
       "source": "Google News",
-      "published": "Tue, 01 Dec 2026 11:13:47 GMT",
-      "snippet": "GPU不是AI瓶頸！群聯憑什麼說記憶體才是AI普及的生死線？ 天下雜誌",
+      "published": "Wed, 02 Dec 2026 06:57:00 GMT",
+      "snippet": "記憶體漲不動了？ DDR4跌2.66% NAND單週重挫8.18% 東森電視",
       "seed_topic": "記憶體",
       "topics": [
         "記憶體"
@@ -1030,17 +1042,17 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "記憶體 OR DRAM OR HBM OR NAND",
-      "title": "WSTS上調明年記憶體成長率至50%，韓國三星、SK海力士「超級循環」再獲確認 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zWGFPakhKU2lPbUkyaG5yQkk4QXNPb3J3N0Y4MWdqQTdxdDlBWk92N2FNdUE4UGJpMmNLQnpmSGpBbFY2YTNsMXRubTlMdEdUTFRXVEZONHdleTBYNTk0QXVXRDh5YWk1cEFLMkZUUlVZXzFNSS1sLXlB?oc=5",
+      "title": "記憶體漲不停！「這檔」連5漲40.4%攜華邦電、旺宏噴2成 青雲狂飆9% - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQa2xwck9qWm9XN1ZBWjNyT1NhN2FoYWR6a0hScFRVRjBxLVNzZmtNS05LT2Q3TkFmbG9kQlV0UHVsRjlJRHd4WmtXdGpHYTRDRE5peEplUE1pemR4d2tWLV9Mbmh3Vks5WUlzaTB0ZUpZRGhmbi0tVEsxWElEODBReW5KeHJ6TmFPdkVzdWdpQ0x1QVhXTU04cG1uVnUxb1VWU2RSRDVfZUItc3BvMURnQ19ESGVUYkVhWmRRNkNUX09JZnI5cWFrLUd3aXJSVk1DZ3ozbHFIcU04N0ZOblNhd0w4S2tUT3lNdkRqcVAyVnkwLTRUbExnWHNoLXRldXNGdXpWejN1MlJHUjUxWHc?oc=5",
       "source": "Google News",
-      "published": "Wed, 02 Dec 2026 02:55:00 GMT",
-      "snippet": "WSTS上調明年記憶體成長率至50%，韓國三星、SK海力士「超級循環」再獲確認 BigGo 財經",
+      "published": "Wed, 02 Dec 2026 01:48:41 GMT",
+      "snippet": "記憶體漲不停！「這檔」連5漲40.4%攜華邦電、旺宏噴2成 青雲狂飆9% Yahoo股市",
       "seed_topic": "記憶體",
       "topics": [
         "記憶體"
       ],
-      "tone_score": 1,
-      "tone": "偏多"
+      "tone_score": 0,
+      "tone": "中性"
     },
     {
       "source_engine": "GoogleNewsRSS",
@@ -1061,11 +1073,11 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "主動式ETF OR 主動 ETF OR ETF 持股",
-      "title": "主動式台股ETF 全贏大盤- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SY2ZVaXFpb3R4TjVnMjJmMk5mR0N1MjRZbkM3OVJNZUhRcjBwVExWelJxU1NfQm5qSzI1S0p4LUVlQjI4U1lMYlZfN3F2V3R5UGlKaE1uUlZfQU45MEd3?oc=5",
+      "title": "台股主動式ETF持股重疊逾6成空頭互踩恐成殺盤放大器| 財經掃描 - 聯合報數位版",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CanNlRkZjUmhER0hYcGRZY0NYTDc4MnVuZXNLX1l1dC1HV3BxbEk0M1BXWVFBVmlGSzQ4TW40WGwzYmNjb3RzT2ZrMTdyZXY4QUp0cWQ0cw?oc=5",
       "source": "Google News",
-      "published": "Tue, 01 Dec 2026 19:00:00 GMT",
-      "snippet": "主動式台股ETF 全贏大盤- 日報 工商時報",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "snippet": "台股主動式ETF持股重疊逾6成空頭互踩恐成殺盤放大器| 財經掃描 聯合報數位版",
       "seed_topic": "主動ETF",
       "topics": [
         "高息/主動ETF",
@@ -1077,11 +1089,26 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "主動式ETF OR 主動 ETF OR ETF 持股",
-      "title": "豪砸25億搶「這8檔」主動式ETF！外資狂掃「瑤池金母」破5.6萬張 獲連7買斥資150億元 - FTNN新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XS3RROFBqUk1fQ0JzcXRkblVvYzlqSGdHTWNtVm9pLUNXQ1BwTjBFSi1PN2NsZG1NcWhqRXExWHE1dDM5UTZXb1RKaw?oc=5",
+      "title": "54萬股民注意！「這主動式ETF」持股大洗牌 國家隊大舉掃貨、單日加碼1.1萬張居冠 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxOb2FQSTNGMDJhOXJ2U1RiS2h2NUZDS20zR1h3VVdMS2JINzVYU3BhR1F3LXByOVM0ZHRtSWx3XzlUcnNWZi1oQmI2OEMtOFdkUnpxa0hiWTlBYVA5WmExTUpob3NWWEFleDlIV2JLQUFfd2VTMkRRRi1MVW56Q2pLaFdXVmxuV2tWVUpTdzl2Q2JBbHFXUF96OWpyQjVEb0hZZDR1a2FGaXVmaGU5d2FheTZ4Wi1sVFdKTU51SmIxb2ZTUDhKSmhOTWZHTi02VmVBS0hIUWNTR0VIUldvcEZ0RlpEN1NkaVN2WjJrMVZqN0E2NzQ2RnVxWTFSZnZ6ZVhOUXlGOXRNVnNjLWJqRGgxVUs5ZzBXZ2dLckRKbDJMcEV2QUNJOGxMTUx0cmpwZzRsN3JlU29wY203anh0ck9OeXRMdm11ai05MUhEMndLQVZhVlZkdGdmcmlVOGRSU1ViZVcyNjBFdHhFVXdEaHVCRXloRjREcHRjbGtyRmtzVWY3d3RqMFk3bGhTSGdnN2J5dlNGLQ?oc=5",
       "source": "Google News",
-      "published": "Tue, 01 Dec 2026 23:00:00 GMT",
-      "snippet": "豪砸25億搶「這8檔」主動式ETF！外資狂掃「瑤池金母」破5.6萬張 獲連7買斥資150億元 FTNN新聞",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "snippet": "54萬股民注意！「這主動式ETF」持股大洗牌 國家隊大舉掃貨、單日加碼1.1萬張居冠 Yahoo股市",
+      "seed_topic": "主動ETF",
+      "topics": [
+        "高息/主動ETF"
+      ],
+      "tone_score": 1,
+      "tone": "偏多"
+    },
+    {
+      "source_engine": "GoogleNewsRSS",
+      "query": "主動式ETF OR 主動 ETF OR ETF 持股",
+      "title": "00406A、00991A、0056…台股最壞已過，年底衝5萬點？超馬芭樂抄底名單曝光：1理由不買00981A - 今周刊",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR21QQjhFeFlMUV9vWG1kZC1XM1M3dHNIMjlncHNYSjNDazNNRlJfdU81amZSdU9vajNvYmRkRl9OSTJia2xURjU4YTd0cUw1YU5zUE8yRU9sM3JrY1JPRFBfQVBTT29SdTl5RVRSeExiYi1XbDJ2WG9LVmd3ckczaQ?oc=5",
+      "source": "Google News",
+      "published": "Wed, 02 Dec 2026 05:54:04 GMT",
+      "snippet": "00406A、00991A、0056…台股最壞已過，年底衝5萬點？超馬芭樂抄底名單曝光：1理由不買00981A 今周刊",
       "seed_topic": "主動ETF",
       "topics": [
         "高息/主動ETF",
@@ -1109,15 +1136,15 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "主動式ETF OR 主動 ETF OR ETF 持股",
-      "title": "AI股大怒神嚇夠了？布局金融股ETF 00998A 今年含息報酬逆勢繳出逾5% 人氣高息主動式ETF仍虧逾2成 - 觀傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKRG1YRlJKRW1hS0MzSkZmYnNZU0t5WUgzZy1wcW5oYXFSaWZoU24yQkl4MV9CT0dYUWNYdW1LTUlyNHlBNWF1cHBQUFFWOWZWdDZzT3ZrYw?oc=5",
+      "title": "大盤連挨熊掌台股主動ETF救駕- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WbTNFX0pDT0pCUWhLTDJiMXVFSXB0Y2tsTkJJT01NcjVJWkxyQnJuUzhjbm5xdzFTOTk4V0EybGFud1YxYlptbjZzX3g4MmJSdHlhSU4zVHVKRTJvanBn?oc=5",
       "source": "Google News",
-      "published": "Wed, 02 Dec 2026 01:12:51 GMT",
-      "snippet": "AI股大怒神嚇夠了？布局金融股ETF 00998A 今年含息報酬逆勢繳出逾5% 人氣高息主動式ETF仍虧逾2成 觀傳媒",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "snippet": "大盤連挨熊掌台股主動ETF救駕- 日報 工商時報",
       "seed_topic": "主動ETF",
       "topics": [
-        "金融",
-        "高息/主動ETF"
+        "高息/主動ETF",
+        "台股大盤"
       ],
       "tone_score": 0,
       "tone": "中性"
@@ -1125,15 +1152,14 @@
     {
       "source_engine": "GoogleNewsRSS",
       "query": "主動式ETF OR 主動 ETF OR ETF 持股",
-      "title": "00406A、00991A、0056…台股最壞已過，年底衝5萬點？超馬芭樂抄底名單曝光：1理由不買00981A - 今周刊",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR21QQjhFeFlMUV9vWG1kZC1XM1M3dHNIMjlncHNYSjNDazNNRlJfdU81amZSdU9vajNvYmRkRl9OSTJia2xURjU4YTd0cUw1YU5zUE8yRU9sM3JrY1JPRFBfQVBTT29SdTl5RVRSeExiYi1XbDJ2WG9LVmd3ckczaQ?oc=5",
+      "title": "主動式ETF「跌落神壇」輸給老大哥 專家：反彈快但要撐得到 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UWlJQTnhvZ3lfeVctVFliZ1NCU292RlEtX0RaTWgxeEhHOU95Z21PcS05NVdGV2lwaHk5ZEV6d0p6OWNsRWdZcktzbHZzZXk0aHfSAVBBVV95cUxPV1hEYTl5dXBqRzRyYXczamdnU2ZmYS1BY3UyYU1KVDE0eDRQRzBQb1FfcGRhMm05Y0JUZWptSm5PYXZ5NWNyendZVVE1MVdBWg?oc=5",
       "source": "Google News",
-      "published": "Wed, 02 Dec 2026 02:49:19 GMT",
-      "snippet": "00406A、00991A、0056…台股最壞已過，年底衝5萬點？超馬芭樂抄底名單曝光：1理由不買00981A 今周刊",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "snippet": "主動式ETF「跌落神壇」輸給老大哥 專家：反彈快但要撐得到 ETtoday財經雲",
       "seed_topic": "主動ETF",
       "topics": [
-        "高息/主動ETF",
-        "台股大盤"
+        "高息/主動ETF"
       ],
       "tone_score": 0,
       "tone": "中性"
@@ -1183,39 +1209,6 @@
         "金融",
         "高息/主動ETF",
         "台股大盤"
-      ],
-      "tone_score": 0,
-      "tone": "中性"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "主動式ETF OR 主動 ETF OR ETF 持股",
-      "title": "欣興爆檢調搜索 名列多檔主動ETF前五大持股 - 財訊",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FZzZyYWlVdUhPaUpSVmlqSjYwbTZINzNzT05seXZPWDJ6U3pISEdsRjdmQS1LZEV2RFJHYXNpbm8xRURWaF9VVXg5T3NMaUVmYVZscVlTOWNkWmhzX2xGalM1WFhMek4tSDVRNXY3aGhTSjl2czNYRF84QQ?oc=5",
-      "source": "Google News",
-      "published": "Fri, 28 Aug 2026 07:00:00 GMT",
-      "snippet": "欣興爆檢調搜索 名列多檔主動ETF前五大持股 財訊",
-      "seed_topic": "主動ETF",
-      "topics": [
-        "PCB/ABF",
-        "高息/主動ETF"
-      ],
-      "tone_score": 0,
-      "tone": "中性"
-    },
-    {
-      "source_engine": "GoogleNewsRSS",
-      "query": "那斯達克 OR 費半 OR NVIDIA OR 美股科技",
-      "title": "費半連四彈逼近萬點，留意MRVL盤後下跌的振盪；台股站穩月線，黃仁勳變數漸除，逢震盪布局｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPYVNsdXB6dUt5TlFUUGNyYUd4eFJ5aG5oMjNtM0d3Vk5oUWR5cGhNMGxIUnVmbTNET1kzcE9oTG1handvRGdnSi1kcjdlYkJEbmNQZUlOaS1DS01hRkpkam8yeC1lTXBYMGd3TkFFVGdVZ0l3OElLcGwyTU5FeWNDMEVLdUo0dE9XNTdXQ2lYbTBiVk1vd1NDS3dha2hGSmlZUGJwSWprbXBEQ2k2Z2d5SEtIbzFqaUtfRE5UcHFfdF9xV1NHdC1KTFREb1BodXp4REhQb1NJd0RJc3VyY0VxRjFfNERIWGJWUW1kZE5rMGs2Ni1wUjhLdjJKUmZnZmlHNm84dGhOX3BtOFNjeGlvSFNEZ0V6c09vMDNvbk1vZ0VvWHNxb2FoNmN6aHZ5cmhMVDlDVWxDZElqMXp2TnhrQVp1R0ItMkI0Mkt5bjhPdTM5UXJhM194TlFDaF9SVXM3cFk4VG8wVnJzM29YQk01cWVvR2V1Ym10Qng3czRWakN4eDRxdjVhOHo1UE5GTnlNTDdYNXRpSUYtbUNtaVNUVTQyRndBT2pZMFQyNmlndXV1S2JfVmhWelZNeXNxcHU4bTNPdjNQcWQySExBdzRGRG41Y1N6UXVrQXZZaVFudS1SZS1aUDNZWUxKeU1SSzBYT2RlRnNKYTRmaHVXSVMyM3lKSTh2TTFWWTZjWHJvTUR5TnpYLTJPMFRaSmd5NkpxcS1EWXlJMXZRZ3ZCbDVQQXcyeUhjbVh6WXVISWozMy1ScllnY0E?oc=5",
-      "source": "Google News",
-      "published": "Wed, 02 Dec 2026 01:01:45 GMT",
-      "snippet": "費半連四彈逼近萬點，留意MRVL盤後下跌的振盪；台股站穩月線，黃仁勳變數漸除，逢震盪布局｜豐雲學堂2026 年 12 月 永豐金證券",
-      "seed_topic": "美股科技",
-      "topics": [
-        "AI伺服器",
-        "台股大盤",
-        "美股科技"
       ],
       "tone_score": 0,
       "tone": "中性"
